@@ -44,8 +44,8 @@ https://www.raylib.com/examples.html
 * From the main menu choose **Project > Properties**.
 * Now go to **C/C++ Build > Settings > Tool Settings** tab.
 * Under **GCC C++ Compiler > Includes > Include paths (-I)** add the path to your **raylib/src** folder.
-* Under **MinGW C++ Linker > Libraries > Libraries (-l)** add **raylib** and **gdi32** libs.
-* Under **MinGW C++ Linker > Libraries > Library search path (-L)** add the path to the **raylib** static library which you previously builded.
+* Under **MinGW C++ Linker > Libraries > Libraries (-l)** add **raylib**, **opengl32**, **gdi32**, and **winmm** libs.
+* Under **MinGW C++ Linker > Libraries > Library search path (-L)** add the path to the **raylib** static library which you previously built.
 
 ### Build and Run!
 
