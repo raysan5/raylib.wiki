@@ -42,14 +42,7 @@ make PLATFORM=PLATFORM_DESKTOP GRAPHICS=GRAPHICS_API_OPENGL_21
 NOTE: To use raylib on Raspbian desktop, you need to had previously installed all desktop windowin system libraries, if you just downloaded [Raspbian Desktop](https://www.raspberrypi.org/downloads/raspberry-pi-desktop/), it comes with all required libraries installed but if you're using a plain (no desktop) Raspbian system, you need to install the following components first:
 ```
 sudo apt-get install --no-install-recommends raspberrypi-ui-mods lxterminal gvfs
-sudo apt-get install libx11-dev
-sudo apt-get install libxcursor-dev
-sudo apt-get install libxinerama-dev
-sudo apt-get install libxrandr-dev
-sudo apt-get install libxi-dev
-sudo apt-get install libasound2-dev
-sudo apt-get install mesa-common-dev
-sudo apt-get install libgl1-mesa-dev
+sudo apt-get install libx11-dev libxcursor-dev libxinerama-dev libxrandr-dev libxi-dev libasound2-dev mesa-common-dev libgl1-mesa-dev
 ```
 raylib also works on [DietPi](https://dietpi.com/) distribution, following libraries are required:
 ```
