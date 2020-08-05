@@ -35,12 +35,10 @@
 * [How To: Code::Blocks](Use-raylib-with-Code-Blocks)
 
 ## Misc Help
-* [How To: Using BMFonts](Using-BMFonts)
-* [How To: audio module as standalone library](Use-audio-module-as-standalone-library)
-* [How To: rlgl module as standalone library](Use-rlgl-module-as-standalone-library)
-* [How To: RPI: Redirect raylib output to Framebuffer](Redirect-raylib-output-to-Framebuffer-1)
-* [How To: RPI: Install and configure Touchscreen](Install-and-configure-Touchscreen-Drivers-(RPi))
+* [How To: Use BMFonts](Using-BMFonts)
 * [How To: Use multiple windows](Use-multiple-windows)
+* [How To: RPI: Redirect raylib output to framebuffer](Redirect-raylib-output-to-Framebuffer-1)
+* [How To: RPI: Install and configure touchscreen](Install-and-configure-Touchscreen-Drivers-(RPi))
 
 ## [FAQ](FAQ)
 
