@@ -19,7 +19,7 @@ Assuming you are using **Visual Studio 2017** and you downloaded raylib from **g
 1. Create a new **Console** project so **File > New > Project...**
 
 2. Go under **Project > Properties of Your Project Name... > C/C++ > General** and include the following additional directories:
-    - `$(raylibSrcDir)\release\include`
+    - `$(raylibSrcDir)\raylib\src`
 
 3. Select **Preprocessor** and include the following preprocessor definitions (for Windows platform):
     - `GRAPHICS_API_OPENGL_33`
