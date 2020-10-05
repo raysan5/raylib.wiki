@@ -6,4 +6,4 @@ Welcome to the raylib wiki! Here you will find information about the raylib libr
 
  - The third section includes miscellaneous information about specific topics related to raylib development (for example, creating SpriteFonts for use with raylib, or configuration of an external TFT on RaspberryPi).
 
-**This wiki is open. Everyone is able (and welcome) to improve sections or add new pages, as required. Please just take a bit of care. :)**
+**This wiki is open. Everyone is able (and welcome) to improve sections or add new pages, as required. Just, please, act responsibly :)**
