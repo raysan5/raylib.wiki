@@ -1,4 +1,4 @@
-Welcome to the raylib wiki! Here you will find information about raylib library.
+Welcome to the raylib wiki! Here you will find information about the raylib library.
 
  - The first section details how raylib is designed and structured, explains decisions taken during the development process, and describes how certain things work internally.
 
