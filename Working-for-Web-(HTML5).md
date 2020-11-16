@@ -23,7 +23,7 @@ _NOTE: Updated installation notes are always [available here](https://emscripten
 
 ### Compiling raylib source code
 
-Before compiling your game, raylib library **must be recompiled for HTML5**, generating `libraylib.bc`.
+Before compiling your game, raylib library **must be recompiled for HTML5**, generating `libraylib.a`.
 
 #### Using Makefile
 
@@ -57,7 +57,7 @@ After the path configuration, just execute the following command:
 
 `make PLATFORM=PLATFORM_WEB -B`
 
-Generated `libraylib.bc` is placed in `raylib\src\libraylib.bc` directory.
+Generated `libraylib.a` is placed in `raylib\src\libraylib.a` directory.
 
 #### Using CMake
 
