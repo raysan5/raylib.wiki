@@ -16,3 +16,4 @@
 
 ## Start coding
 * Go to https://www.raylib.com/examples.html and grab some code to your .cpp file
+* Set your project platform to x64 (if you build your libraries in x64)
