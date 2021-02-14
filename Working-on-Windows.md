@@ -19,7 +19,11 @@ You can watch the video here:
 
 [![compiling raylib on windows using c youtube video](https://blogrudyfaile.files.wordpress.com/2021/02/compiling-raylib-on-windows.jpg)](https://youtu.be/HPDLTQ4J_zQ)
 
-The following instructions are focused on raylib using Notepad++ as the editor and TCC or MinGW as the compiler:
+
+***
+
+
+The instructions below are focused on compiling raylib using Notepad++ as the editor and TCC or MinGW as the compiler:
 
 ### Build raylib using Notepad++ script
 
