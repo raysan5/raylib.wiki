@@ -1,4 +1,9 @@
 # RayLib 3.5 and Visual Studio 2019 configuration
+
+##Preamake Easy Setup
+[@JeffM2510](https://github.com/jeffm2501) has made a guild to easy setup for visual studio using Premake. You can read the wiki page about it here.
+https://github.com/raysan5/raylib/wiki/Easy-Raylib-Setup-for-Windows-with-Visual-Studio
+
 ## Building _raylib.lib_ and _raylib.dll_
 * Download or clone [raysan5/raylib](https://github.com/raysan5/raylib) folder. 
 * In _"(your_folder_location)/raylib/projects/VS2019"_ find _**raylib.sln**_ and open it with **Visual Studio 2019**.
