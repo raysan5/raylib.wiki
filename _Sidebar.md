@@ -31,6 +31,7 @@
 ## IDE Configurations
 * [How To: Visual Studio](Create-Visual-Studio-Project)
 * [How To: Visual Studio 2019](Create-Visual-Studio-2019-Project)
+* [How To: Easy Visual Studio setup with Premake](Easy-Raylib-Setup-for-Windows-with-Visual-Studio)
 * [How To: VSCode](Using-raylib-in-VSCode)
 * [How To: Eclipse](Use-raylib-with-Eclipse)
 * [How To: Sublime Text](Use-raylib-with-Sublime-Text)
