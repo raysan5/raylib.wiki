@@ -74,8 +74,9 @@ Double click the sln file to open your game project in Visual Studio. It will in
   
 ## Develop your game.
 You can now build, debug, and run your game from Visual Studio. 
+
 ![image](https://user-images.githubusercontent.com/322174/1078850
-60-de6c4580-6eac-11eb-87a5-9a209cb03a7a.png
+60-de6c4580-6eac-11eb-87a5-9a209cb03a7a.png)
  
  
 
