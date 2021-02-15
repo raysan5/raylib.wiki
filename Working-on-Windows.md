@@ -6,7 +6,7 @@ It is always recommended that you download a [release](https://github.com/raysan
 
 raylib already comes with ready-to-use makefiles and CMake system to compile source code, examples and templates. You can alternatively download the raylib [Windows Installer](https://github.com/raysan5/raylib/releases).
 
-**raylib Windows Installer** comes with all the required tools to develop with raylib, those tools are:
+The **raylib Windows Installer** comes with all the required tools to develop with raylib, those tools are:
  * C Compiler (TCC or MinGW) - To compile the code, it includes all required system libraries.
  * Notepad++ (preconfigured) - To edit code, it includes ready-to-use scripts to compile code and examples.
  * raylib library - Including, source, release, examples and templates.
