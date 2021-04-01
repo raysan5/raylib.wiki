@@ -2,7 +2,7 @@
 
 
 
-### ⚠️ Important: to use raylib on Windows you must to compile the raylib library itself first.
+### ⚠️ Important: to use raylib on Windows you must compile the raylib library itself first.
 
 You can either compile the [current repository](https://github.com/raysan5/raylib) or download a [release](https://github.com/raysan5/raylib/releases). 
 
