@@ -41,8 +41,7 @@ While working on **raylib 3.0** I took some time to analyze that dependency in d
 | :----: | --------------- | ----------------- |
 | models, shapes, camera | sinf(), asinf(), cosf()<br>acosf(), sqrtf(), atan2f()              | *several funcs.*     |
 | raymath                | sinf(), cosf(), acosf(), tan()<br>fabs(), sqrtf(), fminf(), fmaxf() | *several funcs.*     |
-| core                   | tan()                                                            | BeginMode3D()        |
-| rlgl                   | atan2()                                                          | SetVrConfiguration() |
+| core                   | tan(), atan2()                                                    | BeginMode3D(), InitVrSimulator()       |
 | text                   | sqrtf()                                                          | GenImageFontAtlas()  |
 
 ### stdarg.h
