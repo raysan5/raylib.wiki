@@ -1,5 +1,6 @@
-THIS SEEMS TO BE FOR x86 BASED COMPUTERS (PCs)?
 Guide provided by [Mark in raylib forum](http://forum.raylib.com/index.php?p=/discussion/133/raylib-in-code-blocks-a-how-to)
+
+_NOTE: This guide is intended for Code:Blocks on Windows, using MinGW compiler._
 
 First, under Project Settings check the box that says, *"This is a custom Makefile"*.
 
