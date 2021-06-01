@@ -2,6 +2,7 @@
 ***
 ## Library Design
 * [raylib architecture](raylib-architecture)
+* [raylib syntax analysis](raylib-syntax-analysis)
 * [raylib data structures](raylib-data-structures)
 * [raylib enumerated types](raylib-enumerated-types)
 * [raylib external dependencies](raylib-dependencies)
