@@ -5,3 +5,5 @@
 [GitHub](https://github.com/raysan5/raylib "raylib repository on GitHub")
 &nbsp;&nbsp;\|&nbsp;&nbsp;
 [Discord](https://discord.gg/VkzNHUE)
+&nbsp;&nbsp;\|&nbsp;&nbsp;
+[YouTube](https://www.youtube.com/c/raylib)
