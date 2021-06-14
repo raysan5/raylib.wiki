@@ -148,7 +148,7 @@ void DrawSphereEx();
 void DrawModelEx();
 void DrawModelWiresEx();
 
-// Suffix: *Pro() -> Used for "Professional" versions of same name functions, mode advanced than "Ex"
+// Suffix: *Pro() -> Used for "Professional" versions of same name functions, more advanced than "Ex"
 void DrawRectanglePro();
 void DrawTexturePro();
 void DrawBillboardPro();
