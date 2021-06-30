@@ -29,6 +29,7 @@
 * [CMake Build Options](CMake-Build-Options)
 
 ## IDE Configurations
+* [raylib templates: Get started easily](raylib-templates)
 * [How To: Visual Studio](Create-Visual-Studio-Project)
 * [How To: Visual Studio 2019](Create-Visual-Studio-2019-Project)
 * [How To: Visual Studio with Premake](Easy-Raylib-Setup-for-Windows-with-Visual-Studio)
@@ -36,7 +37,6 @@
 * [How To: Eclipse](Use-raylib-with-Eclipse)
 * [How To: Sublime Text](Use-raylib-with-Sublime-Text)
 * [How To: Code::Blocks](Use-raylib-with-Code-Blocks)
-* [raylib templates: Get started easily](raylib-templates)
 
 ## Misc Help
 * [How To: Use BMFonts](Using-BMFonts)
