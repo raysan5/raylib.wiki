@@ -36,6 +36,7 @@
 * [How To: Eclipse](Use-raylib-with-Eclipse)
 * [How To: Sublime Text](Use-raylib-with-Sublime-Text)
 * [How To: Code::Blocks](Use-raylib-with-Code-Blocks)
+* [Raylib Templates: Get started easily](Raylib-Templates)
 
 ## Misc Help
 * [How To: Use BMFonts](Using-BMFonts)
