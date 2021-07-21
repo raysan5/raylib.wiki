@@ -100,6 +100,7 @@ public class NativeLoader extends android.app.NativeActivity {
             </intent-filter>
         </activity>
     </application>
+    <supports-screens android:anyDensity="true"/>
 </manifest>
 ```
 ### lib/armeabi-v7a/libraylib.a
