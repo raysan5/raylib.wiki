@@ -31,6 +31,7 @@
 * [raylib templates: Get started easily](raylib-templates)
 * [How To: C/C++ Visual Studio with Premake](Easy-Raylib-Setup-for-Windows-with-Visual-Studio)
 * [How To: C/C++ Visual Studio 2019 Manual Setup](Create-Visual-Studio-2019-Project)
+* [How To: C# Visual Studio Setup](Visual-Studio-C%23-Setup)
 * [How To: VSCode](Using-raylib-in-VSCode)
 * [How To: Eclipse](Use-raylib-with-Eclipse)
 * [How To: Sublime Text](Use-raylib-with-Sublime-Text)
