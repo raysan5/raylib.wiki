@@ -11,7 +11,8 @@ Setting up raylib in Visual Studio is very simple.
 
 A simple main program looks like this
 
-```using System;
+```
+using System;
 
 using Raylib_cs;
 
