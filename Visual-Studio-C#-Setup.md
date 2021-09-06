@@ -9,28 +9,28 @@ Setting up raylib in Visual Studio is very simple.
 
 A simple main program looks like this
 
-`using System;`
+```using System;
 
-`using Raylib_cs;`
+using Raylib_cs;
 
-`namespace ConsoleApp`
-`{`
-    `class Program`
-    `{`
-        `static void Main(string[] args)`
-        `{`
-            `Raylib.InitWindow(800, 600, "TEST");`
+namespace ConsoleApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            Raylib.InitWindow(800, 600, "TEST");
 
-            `while (!Raylib.WindowShouldClose())`
-            `{`
-                `Raylib.BeginDrawing();`
-                `Raylib.ClearBackground(Color.RAYWHITE);`
+            while (!Raylib.WindowShouldClose())
+            {
+                Raylib.BeginDrawing();
+                Raylib.ClearBackground(Color.RAYWHITE);
 
-                `Raylib.DrawText("Hello C# Window", 10, 10, 20, Color.RED);`
+                Raylib.DrawText("Hello C# Window", 10, 10, 20, Color.RED);
 
-                `Raylib.EndDrawing();`
-            `}`
-            `Raylib.CloseWindow();`
-        `}`
-    `}`
-`}`
+                Raylib.EndDrawing();
+            }
+            Raylib.CloseWindow();
+        }
+    }
+}
