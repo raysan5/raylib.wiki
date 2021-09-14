@@ -48,7 +48,7 @@ switch (value)
 ```
  - All conditions checks are always between parenthesis but not boolean values:
 ```c
-if ((value > 1) && (value < 50) && valueActive))
+if ( (value > 1) && (value < 50) && valueActive )
 {
 
 }
