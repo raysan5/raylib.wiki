@@ -1,4 +1,4 @@
-# RayLib 3.5 and Visual Studio 2019 configuration
+# Raylib Visual Studio 2019 configuration
 
 ## Premake Easy Setup
 [@JeffM2510](https://github.com/jeffm2501) has made a guild to easy setup for visual studio using Premake. You can read the wiki page about it here.
