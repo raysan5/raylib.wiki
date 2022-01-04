@@ -18,7 +18,7 @@ Note that above process only needs to be done once, if at some point you need to
 
 ## **What are the default paths?**
 
-Like any other library or project, a raylib project requires different [dependencies](https://github.com/raysan5/raylib/wiki/External-dependencies) placed accordingly for a correct compilation. It means external library headers and, eventually, some static library.
+Like any other library or project, a raylib project requires different [dependencies](https://github.com/raysan5/raylib/wiki/raylib-dependencies) placed accordingly for a correct compilation. It means external library headers and, eventually, some static library.
 
 Dependencies depend on platform, so every platform requires some libraries installed in an specific folder to be accesible for the compiler when compiling raylib or a raylib example/game.
 
