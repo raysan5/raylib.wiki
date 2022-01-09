@@ -57,6 +57,8 @@ After the path configuration, just execute the following command:
 
 `make PLATFORM=PLATFORM_WEB -B`
 
+_If you get "emcc: command not found" or a similar error when running `make` but the paths are correct, add `-e` to the end of the make command._
+
 Generated `libraylib.a` is placed in `raylib\src\libraylib.a` directory.
 
 #### Using CMake
@@ -134,6 +136,8 @@ Before compiling the game, review the copied `Makefile` to make sure emscripten 
 Once `Makefile` has been reviewed, to compile raylib source code, just execute the following `make` call from command line:
 
     make PLATFORM=PLATFORM_WEB -B
+
+_If you get "emcc: command not found" or a similar error when running `make` but the paths are correct, add `-e` to the end of the make command._
 
 _Note that required resources should be embedded into a `.data` file using the compiler parameter `--preload-file filename.ext` or `--preload-file folder` (already configured in the `Makefile` to use `resources` directory)._
 
