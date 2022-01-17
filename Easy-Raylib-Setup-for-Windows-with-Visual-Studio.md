@@ -45,7 +45,7 @@ Put the premake5. Exe into your game folder.
 
 ![image](https://user-images.githubusercontent.com/322174/107884989-964d2300-6eac-11eb-8715-088710243ee5.png)
 
-## Download the premake5.lua file from raylibExras
+## Download the premake5.lua and premake-2019.bat file from raylibExras
 Download the premake5.lua and premake-2019.bat files from
 https://github.com/raylib-extras/game-premake
 
