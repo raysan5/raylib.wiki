@@ -157,4 +157,4 @@ RenderTexture2D LoadRenderTextureWithDepthTexture(int width, int height)
     return target;
 }
 ```
-Now the `RenderTexture` depth texture can be drawn as a regular texture... but note that information contained is nor normalized!
+Now the `RenderTexture` depth texture can be drawn as a regular texture... but note that information contained is not normalized!
