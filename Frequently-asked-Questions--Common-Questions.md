@@ -1,7 +1,7 @@
 This page will go over some of the common questions new users have when starting out using raylib.
 # How do I remove the log?
 
-Call `SetTraceLogLevel(LOG_NONE);` before `InitWindow();`
+Call `SetTraceLogLevel(LOG_NONE)` before `InitWindow`
 
 # How do I make a timer?
 
