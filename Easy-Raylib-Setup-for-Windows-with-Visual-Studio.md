@@ -1,3 +1,5 @@
+https://youtu.be/aeiA8HpL6Q4
+
 # Easy Raylib Setup for Visual Studio
 ### Using Premake5
 
