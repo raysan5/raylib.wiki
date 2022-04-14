@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 Welcome to the raylib wiki! Here you will find information about the raylib library.
 
  - The first section (*Library Design*) details how raylib is designed and structured, explains decisions taken during the development process, and describes how certain things work internally.
