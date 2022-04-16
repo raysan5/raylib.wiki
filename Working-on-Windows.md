@@ -1,5 +1,11 @@
 ## Building raylib on Windows
 
+## Simple Setup using Preamke
+The fastest way to get a game setup on windows with MinGW or Visual Studio is to use premake.
+See https://github.com/raylib-extras/game-premake for instructions
+Or the Video tutorial here
+https://www.youtube.com/watch?v=oHIh01L6xQQ
+
 #### Installing and building raylib via vcpkg
 
 You can download and install raylib using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager:
