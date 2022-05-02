@@ -2,7 +2,7 @@ Video tutorial here: https://youtu.be/oHIh01L6xQQ
 
 # Download Files
 Download the game premake repository from 
-https://github.com/raylib-extras/game-premake/tree/no_edit
+https://github.com/raylib-extras/game-premake
 Download the zip file, or clone the repository. It doens't matter what one you use.
 Rename the folder whatever you want. This will be where your entire game proejct will be located.
 
