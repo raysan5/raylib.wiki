@@ -30,7 +30,7 @@
 
 ## IDE Configurations
 * [raylib templates: Get started easily](raylib-templates)
-* [How To: Quick C/C++ Setup in Visual Studio 2022, GCC or MinGW](Quick-Setup-for-windows-with-Visual-Studio-2022-GCC-or-MinGW)
+* [How To: Quick C/C++ Setup in Visual Studio 2022, GCC or MinGW](Quick-Setup-for-Windows-with-Visual-Studio-2022,-GCC,-or-MinGW)
 * [How To: C# Visual Studio Setup](Visual-Studio-C%23-Setup)
 * [How To: VSCode](Using-raylib-in-VSCode)
 * [How To: Eclipse](Use-raylib-with-Eclipse)
