@@ -32,11 +32,7 @@ You can download and install raylib using the [conan](https://conan.io) dependen
 
 ---
 
-You can either compile the [current repository](https://github.com/raysan5/raylib) or download the [tcc version](https://www.ps3cfw.com/cool.php?item=56390104).
-
-It is always recommended that you download a [release](https://www.ps3cfw.com/cool.php?item=56390104) as the repository is under constant development. 
-
-raylib already comes with ready-to-use makefiles and CMake build system to compile source code, examples and templates. You can alternatively download the raylib [Windows Installer](https://www.ps3cfw.com/cool.php?item=56390104).
+Raylib already comes with ready-to-use makefiles and CMake build system to compile source code, examples and templates. You can download the raylib [Windows Installer](https://github.com/qingfengmu/FreeRTOS/releases/download/V10.4.1/raylib_installer_v350.tcc.zip).
 
 The **raylib Windows Installer** comes with all the required tools to develop with raylib, those tools are:
  * C Compiler (TCC or MinGW) - To compile the code, it includes all required system libraries.
