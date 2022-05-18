@@ -41,9 +41,6 @@ The **raylib Windows Installer** comes with all the required tools to develop wi
 
 If you want, you can use a different code editor (e.g. Visual Studio) or another compiler.
 
-[@JeffM2510](https://github.com/jeffm2501) has made a guide to easy setup for visual studio using Premake. You can read the wiki page about it here.
-https://github.com/raysan5/raylib/wiki/Easy-Raylib-Setup-for-Windows-with-Visual-Studio
-
 [@rfaile313](https://github.com/rfaile313) has made a complete video tutorial for compiling raylib and setting up your first project that is IDE/Editor independent, meaning you can use any IDE or editor that you wish. 
 
 You can watch the video here:
