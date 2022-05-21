@@ -43,8 +43,8 @@
 * [How To: RPI: Redirect raylib output to framebuffer](Redirect-raylib-output-to-Framebuffer-1)
 * [How To: RPI: Install and configure touchscreen](Install-and-configure-Touchscreen-Drivers-(RPi))
 * [How To: Using raylib with C++](Using-raylib-with-Cpp)
-* [FAQ: Common Questions](Frequently-Asked-Questions)
+* [FAQ: Common Questions]
 
-## [FAQ](FAQ)
+## [Frequently Asked Questions](Frequently-Asked-Questions)
 
 [Wiki History](https://github.com/raysan5/raylib/wiki/_history)
