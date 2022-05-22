@@ -8,7 +8,7 @@
 - [How do I make a timer?](#how-do-i-make-a-timer)
 - [What do all the fields in `Camera2D` mean?](#what-do-all-the-fields-in-camera2d-mean)
 - [How do I center text on the screen?](#how-do-i-center-text-on-the-screen)
-- [Why does calling `LoadTexture()` crash my program?](#why-does-calling--loadtexture--crash-my-program)
+- [Why does calling `LoadTexture()` crash my program?](#why-does-calling-loadtexture-crash-my-program)
 - [How can I draw a texture flipped?](#how-can-i-draw-a-texture-flipped)
 - [Why is my render texture upside down?](#why-is-my-render-texture-upside-down)
 - [How do I create a depth texture?](#how-do-i-create-a-depth-texture)
