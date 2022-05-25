@@ -5,10 +5,6 @@ Welcome to the raylib wiki! Here you will find information about the raylib libr
  - The last two sections (*IDE Configurations* and *Misc Help*) collect miscellaneous documents that each cover some specific topic related to raylib development (for example, creating SpriteFonts for use with raylib or configuring an external TFT on RaspberryPi).
 
 ## Quick start
-### Premake
-Premake is a very fast and easy way to setup a raylib project on windows and linux for GCC, MinGW, or Visual studio.
-
-Instructions can be found here: [Quick Setup](https://github.com/qingfengmu/game-premake)
 
 ### CMake
 CMake is also an easy way of building your raylib project on any platform. You can find instructions [here](https://github.com/raysan5/raylib/wiki/Working-with-CMake).
