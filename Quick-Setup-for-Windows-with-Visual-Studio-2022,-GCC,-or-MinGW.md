@@ -13,7 +13,7 @@ Download the zip file, or clone the repository. It doens't matter what one you u
 Rename the folder whatever you want. This will be the name of your game.
 
 #(OPTIONAL) Get raylib
-If you wish to use a specific version of raylib, follow the instructions below. If you want the current developmetn version, skip this section and premake will download raylib for you.
+If you wish to use a specific version of raylib, follow the instructions below. If you want the current development version, skip this section and premake will download raylib for you.
 
 ## (OPTIONAL) Download raylib
 Get the raylib sources from 
