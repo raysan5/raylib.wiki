@@ -22,9 +22,13 @@ You need to install some required libraries; **ALSA** for audio, **Mesa** for Op
 ##### Fedora
     sudo dnf install alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel
 
+#### Wayland
+
 Building for wayland requires the following additional packages
 
     sudo dnf install wayland-devel libxkbcommon-devel wayland-protocols-devel
+
+To build raylib for Wayland, `-DUSE_WAYLAND=ON` should be defined in the CMake step or `-DUSE_WAYLAND_DISPLAY=TRUE` in Makefile.
 
 ### Build raylib using make
 You can compile three different types of raylib library:
