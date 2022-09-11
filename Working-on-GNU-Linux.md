@@ -23,7 +23,7 @@ You need to install some required libraries; **ALSA** for audio, **Mesa** for Op
     sudo dnf install alsa-lib-devel mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel libatomic
 
 ##### Arch Linux
-    sudo pacman -S alsa-lib mesa libx11 libxrandr libxi libxcursor
+    sudo pacman -S alsa-lib mesa libx11 libxrandr libxi libxcursor libxinerama
 
 #### Wayland
 
