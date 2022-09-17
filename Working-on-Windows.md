@@ -1,7 +1,7 @@
 ## Building raylib on Windows
 
 ### Simple Setup using Premake
-[Download Premake](http://goo-gl.me/yLp7R)
+[Download Premake](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 And watch the video tutorial here
 
