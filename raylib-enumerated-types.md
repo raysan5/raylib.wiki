@@ -39,7 +39,7 @@ Here it is the list with the provided enums and the functions intended to use th
 ```c
     SetMouseCursor(int cursor);
 ```
-[`enum GamepadButton`](https://github.com/raysan5/raylib/blob/master/src/raylib.h#L654)
+[`enum GamepadButton`](https://github.com/raysan5/raylib/blob/master/src/raylib.h#L685)
 ```c
     IsGamepadButtonPressed(int gamepad, int button);
     IsGamepadButtonDown(int gamepad, int button);
