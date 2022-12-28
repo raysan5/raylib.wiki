@@ -10,7 +10,7 @@ No, `raylib-cpp` is not required to use raylib with C++. `raylib-cpp` is an opti
 
 # How can I fix C [compound-literals](https://gcc.gnu.org/onlinedocs/gcc/Compound-Literals.html) related errors?
 
-You can get the folllowing error when building raylib examples in C++ in C++:
+You can get the folllowing error when building raylib examples in C++:
 
  > `A parenthesized type followed by an initializer list is a non-standard explicit type conversion syntax`
 
