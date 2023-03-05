@@ -30,7 +30,7 @@ Android is based on the Java language, a Java installation is also required to c
 ## Android SDK
 The Android SDK (Software Development Kit) lets you create apps for Android. It has a modular design. The [Android Studio](https://developer.android.com/studio/) contains all of the packages, but in this guide we'll use the command line tools to install only the necessary packages. You can get the command line tools [here](https://developer.android.com/studio/#command-tools).
 
-1. Decompress downloaded `sdk-tools-linux-...` into your project in `android/sdk`. Make sure there is a `cmdline-tools` folder.
+1. Decompress downloaded `commandlinetools-linux-...` into your project in `android/sdk`. Make sure there is a `cmdline-tools` folder.
 2. From the terminal, run the following commands:
 
 ```sh
