@@ -6,7 +6,7 @@ See [raylib-extras/game-premake](https://github.com/raylib-extras/game-premake) 
 
 Or watch the video tutorial here
 
-https://www.youtube.com/watch?v=--gI9083QnU
+https://youtu.be/dQw4w9WgXcQ
 
 #### Installing and building raylib via vcpkg
 
