@@ -5,6 +5,7 @@
 - [What are the default paths?](#what-are-the-default-paths)
 - [What are the dependencies on Windows?](#what-are-the-dependencies-on-windows)
 - [How do I remove the log?](#how-do-i-remove-the-log)
+- [How do I remove the console window?](#how-do-i-remove-the-console-window)
 - [How do I make a timer?](#how-do-i-make-a-timer)
 - [What do all the fields in `Camera2D` mean?](#what-do-all-the-fields-in-camera2d-mean)
 - [How do I center text on the screen?](#how-do-i-center-text-on-the-screen)
@@ -17,7 +18,6 @@
 - [Does raylib support Vulkan? Will raylib support it?](#does-raylib-support-vulkan-will-raylib-support-it)
 - [Why are my assets not loading?](#why-are-my-assets-not-loading)
 - [Why are my sound files not working?](#why-are-my-sound-files-not-working)
-- [How do I remove the console window?](#how-do-i-remove-the-console-window)
 - [How do I setup a custom icon for my executable?](#how-do-i-setup-a-custom-icon-for-my-executable)
 - [How I deal with UTF-16 strings?](#how-i-deal-with-utf-16-strings)
 
@@ -64,6 +64,12 @@ This page will go over some of the common questions new users have when starting
 ## How do I remove the log?
 
 Call `SetTraceLogLevel(LOG_NONE)` before `InitWindow()`
+
+## How do I remove the console window?
+
+It can be removed with a compiler parameter, it depends on the platform and compiler. `gcc` supports `-Wl,--subsystem,windows` or [`-mwindows`](https://gcc.gnu.org/onlinedocs/gcc/x86-Windows-Options.html) compiler options. On Visual Studio, in Configuration Properties > Linker > System > SubSystem choose `Windows (/SUBSYSTEM:WINDOWS)` to avoid console. With other compilers there should be similar options.
+
+<!-- TODO: explain changing the entry point to mainCRTStartup on visual studio -->
 
 ## How do I make a timer?
 
@@ -269,10 +275,6 @@ File loading functions such as `LoadTexture()` check the current working directo
 If you're getting `Failed to open file`, see the above question. If you're getting warnings like `Failed to get frame count for format conversion`, there are two possible causes:
 * The audio device is not initialized, it must be initialized with `InitAudioDevice()` before any sounds can be loaded.
 * The audio file is corrupted or not supported by raylib, try converting it to another format or using a different file.
-
-## How do I remove the console window?
-
-It can be removed with a compiler parameter, it depends on the platform and compiler. `gcc` supports `-Wl,--subsystem,windows` or [`-mwindows`](https://gcc.gnu.org/onlinedocs/gcc/x86-Windows-Options.html) compiler options. On Visual Studio, in Configuration Properties > Linker > System > SubSystem choose `Windows (/SUBSYSTEM:WINDOWS)` to avoid console. With other compilers there should be similar options.
 
 ## How do I setup a custom icon for my executable?
 ### Embedded icon (PE)
