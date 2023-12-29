@@ -146,20 +146,10 @@ zypper in raylib-devel
 [raysan5]: mailto:ray@raylib.com "Ramon Santamaria - Ray San"
 
 ### Fedora
-Fedora hasn't `raylib` in the official repository, so at least I made a [COPR repository](https://copr.fedorainfracloud.org/coprs/nost23/raylib/).
-
-#### First enable [repo](https://copr.fedorainfracloud.org/coprs/nost23/raylib/)
-It contains (both) packages:
+Fedora has `raylib` in the official repository.
 
 * `raylib-devel` - needed **only** for development, installs runtime library too
 * `raylib` - runtime dependency for Fedora based systems
-
-To add the repo:
-```
-#> dnf copr enable nost23/raylib
-```
-
-NOTE: current "spec file" can be found at: https://copr-dist-git.fedorainfracloud.org/cgit/nost23/raylib/raylib.git/tree/raylib.spec
 
 #### To install development files (for development)
 Continue with:
@@ -174,11 +164,6 @@ Continue with:
 ```
 #> dnf install raylib
 ```
-
-**If you have any doubt, [just let me know][dudekaa].**
-
-[dudekaa]: mailto:arnost@arnostdudek.cz "nost23"
-
 
 ### The simplest possible build command
 ```
