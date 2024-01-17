@@ -9,7 +9,7 @@ This is the industry standard IDE for working on windows. A free version is avai
 https://visualstudio.microsoft.com/vs/community/
 *Note* Visual studio is large and somewhat resource intensive, you should have a recently modern computer to use it.
 
-#### MinGW/GCC
+#### MinGW-W64/GCC
 This is an open source C/C++ toolchain that is very lightweight. The best way to get MinGW and GCC is via the W64Devkit
 https://github.com/skeeto/w64devkit/
 Download the w64devkit zip file, unzip it and run W64Devkit.exe. that will give you a terminal that is ready to go.
