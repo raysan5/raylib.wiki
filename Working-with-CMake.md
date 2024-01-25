@@ -19,11 +19,9 @@ if (APPLE)
     target_link_libraries(${PROJECT_NAME} "-framework OpenGL")
 endif()
 ```
-To build, use these commands:
+To generate build files in separate directory and build the project, use these commands:
 ```cmake
-mkdir build # Create a build directory
-cd build && cmake .. # Build from that directory so the build files are in one place
-cmake --build . # Build the project
+cmake -B build && cmake --build build
 ```
 
 ## Loading raylib inside cmake
