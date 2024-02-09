@@ -165,17 +165,19 @@ Continue with:
 #> dnf install raylib
 ```
 
-### The simplest possible build command
-```
-cc main.c -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
-```
-
 ### Arch Linux
 The official Arch Repository contains the `raylib` package. Install via:
 
 ```
 pacman -S raylib
 ```
+
+## The simplest possible build command
+After installing raylib from source or package manager, you can build a project with this command (modify as necessary):
+```
+cc game.c -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
+```
+Creating a Makefile will help with building as the project grows.
 
 ## Common issues
 
