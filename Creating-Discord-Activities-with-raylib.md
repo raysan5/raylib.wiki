@@ -40,32 +40,32 @@ In your `raylib-activities/client/index.html` replace with this content:
 <!DOCTYPE html>
 
 <html lang=en-us>
-	<head>
-		<meta charset=utf-8>
-		<meta content="text/html; charset=utf-8" http-equiv=Content-Type>
+    <head>
+        <meta charset=utf-8>
+        <meta content="text/html; charset=utf-8" http-equiv=Content-Type>
 
-		<title>raylib Discord Activity</title>
+        <title>raylib Discord Activity</title>
 
-		<style>
-			width: 100%;
-			height: 100%;
-			margin: 0;
-			padding: 0;
-			display: block;
-			border: none;
-			background-color: black;
-		</style>
-	</head>
+        <style>
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            display: block;
+            border: none;
+            background-color: black;
+        </style>
+    </head>
 
-	<body>
-		<canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
-		<script>
-			var Module = {
-				canvas: document.getElementById("canvas"),
-			};
-		</script>
-		<script async type="text/javascript" src="game.js"></script>
-	</body>
+    <body>
+        <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="-1"></canvas>
+        <script>
+            var Module = {
+                canvas: document.getElementById("canvas"),
+            };
+        </script>
+        <script async type="text/javascript" src="game.js"></script>
+    </body>
 </html>
 ```
 
