@@ -392,4 +392,4 @@ count  | enum name | values count | comments
 
 One of the goals of raylib is being simple and easy-to-use and many hours have been put into the API design; thinking about the best name for every function, the minimum number of parameters required, the right name of each parameter, the data types structure and more. 
 
-I think this syntax analysis is useful to see what worked for raylib library and also help to improved it.
+I think this syntax analysis is useful to see what worked for raylib library and also help to improve it.
