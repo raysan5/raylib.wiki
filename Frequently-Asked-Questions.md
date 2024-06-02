@@ -424,7 +424,7 @@ void main()
 
 ## Why is raylib using integrated graphics when a dedicated GPU is available?
 
-The GPU used is set by the user through the GPU vendor’s control panel. If you think it’s crucial that a dedicated GPU is used in your program, you can add the following code anywhere in your code to force the use of dedicated AMD or NVIDIA GPUs.
+The GPU used is set by the user through the GPU vendor’s control panel. If you think it’s crucial that a dedicated GPU is used in your program, you can add the following code anywhere in your code to suggest the use of dedicated AMD or NVIDIA GPUs.
 ```c
 #ifdef __cplusplus
 extern "C" {
