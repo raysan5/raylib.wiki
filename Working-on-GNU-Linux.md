@@ -44,7 +44,7 @@ You can compile three different types of raylib library:
 
 Download the raylib repository from [Github](https://github.com/raysan5/raylib), then compile it with:
 
-    git clone https://github.com/raysan5/raylib.git raylib
+    git clone --depth 1 https://github.com/raysan5/raylib.git raylib
     cd raylib/src/
     make PLATFORM=PLATFORM_DESKTOP # To make the static version.
     make PLATFORM=PLATFORM_DESKTOP RAYLIB_LIBTYPE=SHARED # To make the dynamic shared version.
