@@ -52,7 +52,7 @@ Copy the VSCode folder (and all its contents) from raylib/projects/VSCode (from 
 
 Make sure you set the proper paths to your local build of raylib in `c_cpp_properties.json` and `tasks.json`. These will be specific to your installation of raylib.
 
-In `c_cpp_properties.json` make sure that `compilerPath`` is correct:
+In `c_cpp_properties.json` make sure that `compilerPath` is correct:
 
 ```json
 "includePath": [
