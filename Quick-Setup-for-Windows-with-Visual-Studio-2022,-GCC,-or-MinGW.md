@@ -1,21 +1,14 @@
+## Raylib-Quckstart, the simple solution to get started quickly.
+The quickstart is a cross platform template for all desktop platforms that will setup raylib automatically.
 
-# raylib Setup using Premake5
-This is a simplified set of instructions for how to setup a project using premake.
+https://github.com/raylib-extras/raylib-quickstart
 
-## Video Tutorial
-A video covering this process is here
-https://youtu.be/--gI9083QnU
+It works with many compilers on windows, linux and Mac OS. Works with makefiles, visual studio, and VSCode.
 
-# Download this repository
-Download the game premake repository from 
-https://github.com/raylib-extras/game-premake.
-Download the zip file, or clone the repository. It doens't matter what one you use.
-Rename the folder whatever you want. This will be the name of your game.
+Simply follow the instructions in that link and you will be done, you do not need to use the rest of this document.
 
-#(OPTIONAL) Get raylib
-If you wish to use a specific version of raylib, follow the instructions below. If you want the current development version, skip this section and premake will download raylib for you.
 
-## (OPTIONAL) Download raylib
+## (Manual Setup) Download raylib
 Get the raylib sources from 
 https://github.com/raysan5/raylib
 Download the zip file, or clone the repository. It doens't matter what one you use.
