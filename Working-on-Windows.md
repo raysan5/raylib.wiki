@@ -34,7 +34,7 @@ This guide should work across all platforms, but the example is demonstrated on 
 3. Compile the C (i.e., test.c) file using the following command:
 `zig cc -o test.exe test.c -I"C:\raylib\include" "C:\raylib\lib\libraylib.a" -lopengl32 -lgdi32 -lwinmm`
 ## Other methods
-If you do not want to use the quiuckstart, you have several options
+If you do not want to use the quickstart, you have several options 
 
 ## Manual Setup with W64Devkit
 1. Download `w64devkit-x.xx.x.zip` from https://github.com/skeeto/w64devkit
