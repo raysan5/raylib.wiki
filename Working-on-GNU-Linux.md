@@ -1,4 +1,4 @@
-#Dependencies
+## Dependencies
 
 Raylib as several dependencies that you need in order to work with it.
 
