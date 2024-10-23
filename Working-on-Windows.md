@@ -81,7 +81,7 @@ int main() {
 
 Using MinGW make tool, just navigate from command line to `raylib/src/` folder and type:
 
-    mingw32-make PLATFORM=PLATFORM_DESKTOP
+    make
 
 ### Installing and building raylib via vcpkg
 
