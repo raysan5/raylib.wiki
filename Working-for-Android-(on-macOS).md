@@ -23,8 +23,6 @@ This is simple as in we're just using shell commands, no cmake, no builders of a
     /project1/AndroidManifest.xml
 
 ### /res/values/strings.xml
-
-> Note: This is likely not necessary.
   
     <?xml version="1.0" encoding="utf-8"?>
     <resources>
