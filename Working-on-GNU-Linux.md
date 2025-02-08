@@ -59,6 +59,8 @@ You can compile three different types of raylib library:
 * The dynamic shared library
 * The web library
 
+If you are unsure about which one you should use, pick the static library.
+
 Download the raylib repository from [Github](https://github.com/raysan5/raylib), then compile it with:
 
     git clone --depth 1 https://github.com/raysan5/raylib.git raylib
