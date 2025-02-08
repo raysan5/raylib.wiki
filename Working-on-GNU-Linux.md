@@ -56,7 +56,7 @@ To build raylib for Wayland, `-DUSE_WAYLAND=ON` should be defined in the CMake s
 You can compile three different types of raylib library:
 
 * The static library (default method)
-* The dynamic shared library (often used on Linux)
+* The dynamic shared library
 * The web library
 
 Download the raylib repository from [Github](https://github.com/raysan5/raylib), then compile it with:
