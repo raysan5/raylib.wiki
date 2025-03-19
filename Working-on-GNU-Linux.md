@@ -20,7 +20,7 @@ You need to install some required libraries; **ALSA** for audio, **Mesa** for Op
     sudo pacman -S alsa-lib mesa libx11 libxrandr libxi libxcursor libxinerama
 
 ##### Void Linux
-    sudo xbps-install alsa-lib-devel libglvnd-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel mesa MesaLib-devel
+    sudo xbps-install make alsa-lib-devel libglvnd-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel mesa MesaLib-devel
  - ##### For intel drivers
        sudo xbps-install mesa-dri mesa-intel-dri
 
