@@ -44,7 +44,7 @@ This guide is for all GNU/Linux distros, just note that APT is used as package m
 
 #### Wayland
 
- > WARNING: Wayland building requires manual generation of some wayland specific files. GLFW support for Wayland is "experimental and incomplete". For more info check issue [#2666](https://github.com/raysan5/raylib/issues/2666)
+ > WARNING: Wayland building requires manual generation of some wayland specific files. For more info check issue [#2666](https://github.com/raysan5/raylib/issues/2666)
 
 Building for wayland requires the following additional packages
 
