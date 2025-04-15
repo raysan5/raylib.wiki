@@ -1,7 +1,7 @@
 Here is a list of raylib templates on github that can help get you started quickly. 
 Just navigate to them, press the "Use this template" button, create your own repo, clone it and run it!
 
-## Raylib-Quckstart, the simple solution to get started quickly.
+## Raylib-Quickstart, the simple solution to get started quickly.
 The quickstart is a cross platform template for all desktop platforms that will setup raylib automatically.
 
 https://github.com/raylib-extras/raylib-quickstart
