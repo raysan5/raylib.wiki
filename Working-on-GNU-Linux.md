@@ -36,7 +36,7 @@ Simply follow the instructions in that link and you will be done, you do not nee
 
 ## Building Library Manually
 
-To build your raylib game for GNU/Linux you need to download raylib git repository. raylib already comes with ready-to-use makefiles and CMake system to compile source code, examples and templates.  
+To build your raylib game for GNU/Linux you need to download raylib git repository.Raylib already comes with ready-to-use makefiles and CMake system to compile source code, examples and templates.  
 
 This guide is for all GNU/Linux distros, just note that APT is used as package manager for Debian based distros.
 
