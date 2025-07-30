@@ -1,3 +1,5 @@
+## [Frequently Asked Questions](https://github.com/raysan5/raylib/wiki/Frequently-Asked-Questions)
+
 ## Library Design
 * [Architecture](raylib-architecture)
 * [Syntax analysis](raylib-syntax-analysis)
@@ -44,7 +46,5 @@
 * [How To: Use multiple windows](Use-multiple-windows)
 * [How To: Screen Recording](https://github.com/raysan5/raylib/wiki/How-To:-Screen-Recording)
 * [Community Resources](Community-Resources)
-
-## [Frequently Asked Questions](https://github.com/raysan5/raylib/wiki/Frequently-Asked-Questions)
 
 [Wiki History](https://github.com/raysan5/raylib/wiki/_history)
