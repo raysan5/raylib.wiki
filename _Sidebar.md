@@ -40,6 +40,7 @@
 
 ## Misc Help
 * [How To: Use BMFonts](Using-BMFonts)
+* [How To: Using SPI Displays with raylib](Using-SPI-Displays-with-raylib)
 * [How To: RPI: Redirect raylib output to framebuffer](Redirect-raylib-output-to-Framebuffer-1)
 * [How To: RPI: Install and configure touchscreen](Install-and-configure-Touchscreen-Drivers-(RPi))
 * [How To: Using raylib with C++](Using-raylib-with-Cpp)
