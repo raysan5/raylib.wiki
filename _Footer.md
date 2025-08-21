@@ -6,4 +6,4 @@
 &nbsp;&nbsp;\|&nbsp;&nbsp;
 [Discord](https://discord.gg/VkzNHUE)
 &nbsp;&nbsp;\|&nbsp;&nbsp; 
-[YouTube](https://www.youtube.com/c/raylib)
+[YouTube](https://www.youtube.com/c/raylib) 
