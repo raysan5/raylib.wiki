@@ -77,6 +77,9 @@ You can build raylib using either **CMake** or **Make**. Follow the steps below 
 
    - After building, the static library `libraylib.a` will be located in `Build/raylib/`
 
+> [!IMPORTANT]
+> When using the NDK toolchain file, the output library always includes debug symbols, even in release mode. This is not an issue if you use the Android Gradle Plugin to package your APK. However, if you are packaging the APK manually, consider stripping unused symbols with NDK's `llvm-strip` before including the libraries in your release APK.
+
 2. **Using Make**
 
    - Navigate to the source folder:
@@ -99,7 +102,6 @@ You can build raylib using either **CMake** or **Make**. Follow the steps below 
    - **Make**: `RAYLIB_LIBTYPE=SHARED`
 
    You might also find [this discussion](https://github.com/raysan5/raylib/issues/5114) helpful.
-
 
 > [!WARNING]
 > Your Android device may have a 64-bit CPU, but the installed OS could still be 32-bit. Make sure the selected ABI matches your device architecture.
