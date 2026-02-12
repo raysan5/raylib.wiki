@@ -363,7 +363,7 @@ A: This seems to have two causes:
 				return this.requestPointerLock();
 			}
 		}
-```
+	```
 
 
 **Please, feel free to add here your FAQ/Issues to help others!!!**
