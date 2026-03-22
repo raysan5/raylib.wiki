@@ -147,10 +147,10 @@ In `raylib/examples` run:
 
 Instead of using the embedded GLFW, you can download GLFW3 and build it from source (it requires CMake).
 
-    wget https://github.com/glfw/glfw/releases/download/3.2.1/glfw-3.2.1.zip
-    unzip glfw-3.2.1.zip
-    cd glfw-3.2.1
-    cmake
+    wget https://github.com/glfw/glfw/releases/download/3.4/glfw-3.4.zip
+    unzip glfw-3.4.zip
+    cd glfw-3.4
+    cmake .
     sudo make install
 
 Now with GLFW installed, you may build raylib while specifying `USE_EXTERNAL_GLFW`:
