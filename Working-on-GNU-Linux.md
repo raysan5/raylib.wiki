@@ -219,6 +219,17 @@ scl enable devtoolset-9 bash
 cd raylib/src/
 make PLATFORM=PLATFORM_DESKTOP GRAPHICS=GRAPHICS_API_OPENGL_11 -B
 ```
+### Debian
+On Debian 14 'Forky' or above and Debian Unstable, raylib is available in the <a href="https://tracker.debian.org/pkg/raylib">official Debian archive</a>:
+
+#### To install development files (for development):
+```
+sudo apt install libraylib-dev
+```
+#### To install library only (for runtime):
+```
+sudo apt install libraylib550
+```
 
 ### Nix/NixOS
 1. Begin by downloading the latest stable release of raylib into your project folder. Use the following commands:
@@ -324,6 +335,7 @@ RAYLIB ?= ./external/raylib-5.5/src/
 all:
     gcc src/main.c -I $(RAYLIB) -L $(RAYLIB) -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ```
+
 
 ## The simplest possible build command
 After installing raylib from source or package manager, you can build a project with this command (modify as necessary):
