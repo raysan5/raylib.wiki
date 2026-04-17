@@ -199,6 +199,9 @@ emcc -o game.html game.c -Os -Wall ./path-to/libraylib.a -I. -Ipath-to-raylib-h 
 ```
 emcc -o game.html game.c -Os -Wall ./path-to/libraylib.a -I. -Ipath-to-raylib-h -L. -Lpath-to-libraylib-a -s USE_GLFW=3 -s ASYNCIFY --shell-file path-to/shell.html -DPLATFORM_WEB
 ```
+
+If you compiled raylib with GRAPHICS_API_OPENGL_ES3 earlier, then be sure to also pass `-s MAX_WEBGL_VERSION=2`
+
 The compilation line is quite standard, similar to any other compiler and platform. Here a small explanation of the different parameters:
 ```
   -o game.html    // Output file, the .html extension determines the files that need to be generated: `.wasm`, `.js` (glue code) and `.html` (optional: `.data`). All files are already configured to just work.
@@ -210,6 +213,7 @@ The compilation line is quite standard, similar to any other compiler and platfo
   -s USE_GLFW=3   // We tell the linker that the game/library uses GLFW3 library internally, it must be linked automatically (emscripten provides the implementation)
   -s ASYNCIFY     // Add this flag ONLY in case we are using ASYNCIFY code
   --shell-file path-to/shell.html  // All webs need a "shell" structure to load and run the game, by default emscripten has a `shell.html` but we can provide our own
+  -s MAX_WEBGL_VERSION=2           // Increases WebGL version targeting to 2 (needed if using ES3 support)
 ```
 
 There are some additional emscripten flags that can be useful if the game requires them. For example, in case of resources loading (images, textures, audio, fonts, models..), they need to be compiled with code (`.data` file generated). Web games use an internal Virtual-File-System to store data. Also note that the maximum memory size required by the application (considering everything the game will load) SHOULD be provided.
@@ -368,5 +372,8 @@ Q: DisableCursor doesn't work after Escape pressed?
 
 A: Browsers don't allow cursor lock immediately after an unlock user gesture, but they will after 1-2 seconds.
 
+Q: My game renders as black screen, and in the browser console I get a shader error that says "ERROR: unsupported shader version" even though I am not even using any custom shaders?
+
+A: One thing to check is if you compiled raylib with OpenGL ES3 but did not compile your game with the [WebGL-friendly subset of OpenGL ES 2.0/3.0](https://emscripten.org/docs/porting/multimedia_and_graphics/OpenGL-support.html#webgl-friendly-subset-of-opengl-es-2-0-3-0).  To do this, when you compile your game, include `-sMAX_WEBGL_VERSION=2`
 
 **Please, feel free to add here your FAQ/Issues to help others!!!**
