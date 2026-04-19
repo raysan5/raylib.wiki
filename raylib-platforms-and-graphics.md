@@ -4,18 +4,22 @@ All OpenGL API calls are contained in the rlgl module. This module works as a la
 
 Here is a table with the different OpenGL configurations supported by raylib on the different platforms:
 
+**NOTE: `PLATFORM_DESKTOP` fallbacks to `PLATFORM_DESKTOP_GLFW` by default!**
+
 PLATFORM Flag | Platform/OS | OpenGL version | Notes
 --- | :-------: | :-------: | ---
-PLATFORM_DESKTOP | Windows | `OpenGL 1.1`<br> `OpenGL 2.1`<br> `OpenGL 3.3` | Multiple Windows desktop versions supported: XP, 7, 8, 10
-PLATFORM_DESKTOP | Linux | `OpenGL 1.1`<br> `OpenGL 2.1`<br> `OpenGL 3.3` | Multiple distros supported: Ubuntu, Debian, openSUSE, Arch...
-PLATFORM_DESKTOP | macOS | `OpenGL 1.1`<br> `OpenGL 2.1`<br> `OpenGL 3.3` | Any version that supports at least OpenGL 1.1
-PLATFORM_ANDROID | Android | `OpenGL ES 2.0` | Supported from API level 16 (JellyBean 4.1.x)
-PLATFORM_UWP | Windows UWP | `OpenGL ES 2.0` | Supports any UWP device (Desktop App, Phones, Xbox One...). Runs over Direct3D 11 using [ANGLE](https://github.com/google/angle) emulation layer.
-PLATFORM_RPI | Raspbian (native) | `OpenGL ES 2.0` | Runs graphics natively on console, no X11 windowing/inputs system required.
-PLATFORM_RPI | Raspbian (X11 desktop) | `OpenGL 1.1`<br> `OpenGL 2.1` | Runs on X11 desktop, requires VC4 OpenGL driver enabled.
-PLATFORM_WEB | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)` | `OpenGL ES 2.0` transformed to `WebGL 1.0` on compilation <br>(using `emscripten SDK`), no emulation layer, only pure `WebGL 1.0` translation.
+PLATFORM_MEMORY | - | `OpenGL Software` | Output to memory buffer
+PLATFORM_DESKTOP_GLFW | Windows<br>Linux<br>macOS | `OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>_`OpenGL 4.3`_ | macOS does not support `OpenGL 4.3`
+PLATFORM_DESKTOP_SDL | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | SDL2 and SDL3 supported
+PLATFORM_DESKTOP_RGFW | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | -
+PLATFORM_DESKTOP_WIN32 | Windows | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | -
+PLATFORM_ANDROID | Android | `OpenGL ES 2.0`<br>`OpenGL ES 3.0` | Supported from API level 21
+PLATFORM_DRM | Linux kernel (native) | `OpenGL ES 2.0`<br>`OpenGL ES 3.0` | Runs graphics natively over kernel, no X11/Wayland windowing system required
+PLATFORM_WEB | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation, uses `libglfw.js` wrapper
+PLATFORM_WEB_RGFW | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation
+PLATFORM_WEB_EMSCRIPTEN | HTML5 (browser) | `OpenGL Software`<br>`WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation, Software renderer uses 2d canvas
 
-Additional graphic backends (not supported by default): 
+Additional graphic backends potentially supported but not much tested: 
 
 PLATFORM Flag | Platform/OS | OpenGL version | Notes
 --- | :-------: | :-------: | ---
