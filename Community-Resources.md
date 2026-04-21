@@ -19,6 +19,8 @@ This is a list of community resources, originally listed in [awesome-raylib](htt
 | [Libre](https://github.com/haydenhigg/Libre) | haydenhigg | Crystal graphics library that is built on Raylib. |
 | [TileMap](https://github.com/nezvers/TileMap) | nezvers | TileMap system for raylib. |
 | [nuklear_raylib](https://github.com/RobLoach/nuklear_raylib) | RobLoach | Nuklear immediate mode GUI for raylib. |
+| [raylib-aseprite](https://github.com/RobLoach/raylib-aseprite) | RobLoach | Load [Aseprite](https://www.mapeditor.org/) sprites for use in raylib. |
+| [raylib-tiled](https://github.com/RobLoach/raylib-tiled) | RobLoach | Load and draw [Tiled](https://www.mapeditor.org/) 2D tile maps.  |
 | [zgui](https://github.com/zworld-apps/zgui) | zworld-apps | GUI system based on Constraints for raylib, Written in Go. |
 | [visual-go](https://github.com/Slixe/visual-go) | Slixe | Go Framework to create simple application using raylib & Flex. |
 | [rlyeh](https://github.com/basp1/rlyeh) | basp1 | Simple and easy-to-use GUI API library for raylib-go, Written in Go. |
@@ -85,7 +87,6 @@ This is a list of community resources, originally listed in [awesome-raylib](htt
 | [ttme](https://github.com/hfabre/ttme) | hfabre | Tiny tile map editor, Written in Go. |
 | [ArtColor](https://github.com/ProfJski/ArtColors) | ProfJski | Intuitive color mixing in a subtractive Red-Yellow-Blue color space. A traditional art school color wheel and palette selector for triadic, split-complementary and tetradic color harmonies. RGB-to-RYB conversion with simple formulas. Built with raylib. |
 | [experimental-raygui-editor](https://github.com/Demizdor/experimental-raygui-editor) | Demizdor | Experimental GUI editor for raygui. |
-| [raylib-meson](https://github.com/RobLoach/raylib-meson) | RobLoach | raylib meson build system. |
 | [Raylib-Buildfiles](https://github.com/rfaile313/Raylib-Buildfiles) | rfaile313 | Simple Makefile that incorporates Raylib on OS: Windows && Platform: Desktop. |
 | [music-player](https://github.com/redsled84/music-player) | redsled84 | Linked list music player using raylib. |
 | [riley-duper](https://github.com/ArnautDaniel/riley-duper) | ArnautDaniel | Application for sorting images based on related "types" of items in the pictures. Riley-Duper will output a hidden file that contains the pictures which are linked together. |
@@ -236,7 +237,6 @@ These are bindings not currently listed in [BINDINGS.md](https://github.com/rays
 | [tmx](https://github.com/baylej/tmx) | baylej | C tmx map loader have example uses raylib [here](https://github.com/baylej/tmx/tree/master/examples/raylib)! |
 | [MandelbrotGoLang](https://github.com/albertnadal/MandelbrotGoLang) | albertnadal | Distributed computing Mandelbrot implementation using GoLang, gRPC and RayLib. |
 | [raylib_tiled_import_with_tmx](https://github.com/OnACoffeeBreak/raylib_tiled_import_with_tmx) | OnACoffeeBreak | Example of how to use Raylib to import and display a Tiled map editor file. |
-| [raylib-meson-sample](https://github.com/RobLoach/raylib-meson-sample) | RobLoach | Example of building a raylib application with Meson. |
 | [Raylib-shaders](https://github.com/MrOneTwo/Raylib-shaders) | MrOneTwo | Having fun with shaders. |
 | [Demo-Paradox](https://github.com/anatagawa/Demo-Paradox) | anatagawa | Demo with Raylib. |
 | [Demo-Interpole](https://github.com/anatagawa/Demo-Interpole) | anatagawa | Demo with Raylib. |
