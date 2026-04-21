@@ -48,8 +48,7 @@ This is a list of community resources, originally listed in [awesome-raylib](htt
 | [Raylib-GBuffers](https://github.com/TheLumaio/Raylib-GBuffers) | TheLumaio | GBuffer implementation for raylib. |
 | [RayLib-Utilities](https://github.com/zzador/RayLib-Utilities) | zzador | Some utility & helper functions for raylib and raygui. |
 | [libraygun](https://github.com/jozanza/libraygun) | jozanza | Utils for raylib. |
-| [raylibExtras](https://github.com/JeffM2501/raylibExtras) | JeffM2501 | C++ Utilities and common code for use with raylib. |
-| [raylibImGui](https://github.com/Ushio/raylibImGui) | Ushio | C++ Dear ImGui integration for raylib. |
+| [raylibExtras](https://github.com/raylib-extras) | JeffM2501 | extensions and examples for use with raylib. |
 | [displayfx_raylib](https://github.com/nicholasimon/displayfx_raylib) | nicholasimon | Few effects to use on top of your game screen, scanlines, noise lines and pixel noise, written in Go. |
 | [rlgutils](https://github.com/JacobLondon/rlgutils) | JacobLondon | Golang utilities for raylib. |
 | [PaperSDL](https://github.com/thyliverman/PaperSDL) | thyliverman | Small software library, designed to make using Raylib-CS simpler and more concise, Written in C#. |
