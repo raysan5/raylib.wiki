@@ -15,7 +15,7 @@ This is a list of community resources, originally listed in [awesome-raylib](htt
 | [raudio](https://github.com/raysan5/raudio) | raysan5 | Simple and easy-to-use audio library based on miniaudio. |
 | [ECSlib](https://github.com/firststef/ECSlib) | firststef | Library with ECS classes in C++ using raylib. |
 | [tbag](https://github.com/osom8979/tbag) | osom8979 | Third party extension utility project. |
-| [imgui-impl-raylib](https://github.com/oswjk/imgui-impl-raylib) | oswjk | Raylib backend for Dear ImGui. |
+| [rlImGui](https://github.com/raylib-extras/rlImGui) | RaylibExtras| Raylib backend for Dear ImGui. |
 | [Libre](https://github.com/haydenhigg/Libre) | haydenhigg | Crystal graphics library that is built on Raylib. |
 | [TileMap](https://github.com/nezvers/TileMap) | nezvers | TileMap system for raylib. |
 | [nuklear_raylib](https://github.com/RobLoach/nuklear_raylib) | RobLoach | Nuklear immediate mode GUI for raylib. |
