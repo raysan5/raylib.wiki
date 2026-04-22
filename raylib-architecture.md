@@ -1,4 +1,4 @@
-![image](https://github.com/raysan5/raylib.com/blob/master/images/raylib_architecture_v5.5.png "raylib v5.5 architecture")
+![image](https://github.com/raysan5/raylib.com/blob/master/images/raylib_architecture_v6.0.png "raylib v6.0 architecture")
 
 raylib is a highly modular library. Everything is contained within a small number of well defined, specific and self-contained modules, each organized according to its primary functionality (nicely avoiding the huge tree of recursive dependencies, typical of other C libraries).
 
@@ -16,6 +16,7 @@ Those seven modules share a common header, named [`raylib.h`](https://github.com
 Beyond the seven main modules that are described above, there is a small collection of additional modules that implement extra features:
 
  - [`raymath`](https://github.com/raysan5/raylib/blob/master/src/raymath.h): Vector2, Vector3, Matrix and Quaternion math related functions.
+ - [`rlsw`](https://github.com/raysan5/raylib/blob/master/src/external/rlsw.h): Software renderer, implements a OpenGL 1.1+ pipeline
  - [`rcamera`](https://github.com/raysan5/raylib/blob/master/src/rcamera.h): 3D Camera system (free, 1st person, 3rd person, custom).
  - [`rgestures`](https://github.com/raysan5/raylib/blob/master/src/rgestures.h): Touch gesture detection and processing (Tap, Swipe, Drag, Pinch).
  - [`raygui`](https://github.com/raysan5/raygui): Simple IMGUI system with several controls for tools development.
