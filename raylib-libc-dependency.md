@@ -35,7 +35,7 @@ While working on **raylib 3.0** I took some time to analyze that dependency in d
 
 | module | libc function   | raylib function   |
 | :----: | --------------- | ----------------- |
-| rmodels, rshapes, rcamera | sinf()<br>asinf()<br>cosf()<br>acosf()<br>sqrtf()<br>atan2f()  | *several funcs.*     |
+| rmodels<br>rshapes<br>rcamera | sinf()<br>asinf()<br>cosf()<br>acosf()<br>sqrtf()<br>atan2f()  | *several funcs.*     |
 | raymath   | sinf()<br>cosf()<br>acosf()<br>tan()<br>fabs()<br>sqrtf()<br>fminf()<br>fmaxf() | *several funcs.*     |
 | rcore     | tan()<br>atan2()        | BeginMode3D(), InitVrSimulator()       |
 | rtext     | sqrtf()                 | GenImageFontAtlas()   |
