@@ -11,13 +11,13 @@ PLATFORM Flag | Platform/OS | OpenGL version | Notes
 PLATFORM_MEMORY | - | `OpenGL Software` | Output to memory buffer
 PLATFORM_DESKTOP_GLFW | Windows<br>Linux<br>macOS | `OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>_`OpenGL 4.3`_ | macOS does not support `OpenGL 4.3`
 PLATFORM_DESKTOP_SDL | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | SDL2 and SDL3 supported
-PLATFORM_DESKTOP_RGFW | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | -
-PLATFORM_DESKTOP_WIN32 | Windows | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | -
+PLATFORM_DESKTOP_RGFW | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | Added on `raylib 5.5`
+PLATFORM_DESKTOP_WIN32 | Windows | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | **NEW** on `raylib 6.0`. Win32 API implementation.
 PLATFORM_ANDROID | Android | `OpenGL ES 2.0`<br>`OpenGL ES 3.0` | Supported from API level 21
 PLATFORM_DRM | Linux kernel (native) | `OpenGL ES 2.0`<br>`OpenGL ES 3.0` | Runs graphics natively over kernel, no X11/Wayland windowing system required
 PLATFORM_WEB | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation, uses `libglfw.js` wrapper
-PLATFORM_WEB_RGFW | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation
-PLATFORM_WEB_EMSCRIPTEN | HTML5 (browser) | `OpenGL Software`<br>`WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Requires emsdk for compilation, Software renderer uses 2d canvas
+PLATFORM_WEB_RGFW | HTML5 (browser) | `WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | Added on `raylib 5.5`. Requires `emsdk` for compilation
+PLATFORM_WEB_EMSCRIPTEN | HTML5 (browser) | `OpenGL Software`<br>`WebGL 1.0 (OpenGL ES 2.0)`<br>`WebGL 2.0 (OpenGL ES 3.0)` | **NEW** on `raylib 6.0`. Requires `emsdk` for compilation, supports **software renderer on a 2d canvas**
 
 Additional graphic backends potentially supported but not much tested: 
 
