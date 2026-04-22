@@ -41,10 +41,12 @@ who has authored video games before.
     struct Shader;           [ 8 bytes]    [+8 bytes]   // OpenGL program id, locations array pointer
     struct Material;         [16 bytes]    [+16 bytes]  // Shader and maps array pointer
     struct MaterialMap       [28 bytes]          -      // Texture, color and value
-    struct Model;            [96 bytes]    [+24 bytes]  // Meshes+materials array pointers, transform matrix (64 bytes)
-    struct ModelAnimation;   [48 bytes]    [+8 bytes]   // Skeletal bones data and frames transformation
-    struct BoneInfo;         [36 bytes]          -      // Bone name (32 bytes) and parent id
+    struct Model;            [104 bytes]   [+20 bytes]  // Meshes, materials, skeleton, anims, transform matrix (64 bytes)
     struct Transform;        [40 bytes]          -      // Vertex transformation: translation, rotation, scale
+    struct ModelAnimPose     [40 bytes]          -      // Transform alias, anim pose, an array of Transform[]
+    struct BoneInfo;         [36 bytes]          -      // Bone name (32 bytes) and parent id
+    struct ModelSkeleton;    [12 bytes]    [+8 bytes]   // Skeleton, animation bones hierarchy
+    struct ModelAnimation;   [44 bytes]    [+4 bytes]   // ModelAnimation, contains a full animation sequence
 
     struct Ray;              [24 bytes]          -      // Ray-casting position+direction vectors
     struct RayCollision;     [32 bytes]          -      // Ray collision information
