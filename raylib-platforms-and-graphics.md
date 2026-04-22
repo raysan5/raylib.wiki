@@ -8,7 +8,7 @@ Here is a table with the different OpenGL configurations supported by raylib on 
 
 PLATFORM Flag | Platform/OS | OpenGL version | Notes
 --- | :-------: | :-------: | ---
-PLATFORM_MEMORY | - | `OpenGL Software` | Output to memory buffer
+PLATFORM_MEMORY | - | `OpenGL Software` | **NEW** on `raylib 6.0`. Output to **memory buffer**
 PLATFORM_DESKTOP_GLFW | Windows<br>Linux<br>macOS | `OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>_`OpenGL 4.3`_ | `macOS` does not support `OpenGL 4.3`
 PLATFORM_DESKTOP_SDL | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | `SDL2` and `SDL3` supported
 PLATFORM_DESKTOP_RGFW | Windows<br>Linux<br>macOS | `OpenGL Software`<br>`OpenGL 1.1`<br>`OpenGL 2.1`<br>`OpenGL 3.3`<br>`OpenGL 4.3` | Added on `raylib 5.5`
