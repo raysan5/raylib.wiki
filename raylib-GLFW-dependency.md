@@ -1,3 +1,5 @@
+**NOTE: Keeping this page for historical reasons but since `raylib 5.0` a new [`rcore_<platform>`](https://github.com/raysan5/raylib/blob/master/src/platforms/rcore_template.c) template was created to allow additional platforms to be easely plugged into raylib. Check [`rcore_template.c`](https://github.com/raysan5/raylib/blob/master/src/platforms/rcore_template.c) for reference!**
+
 raylib uses the [GLFW library](https://github.com/glfw/glfw) for managing *Window* and *Input* events on the following platforms:
 
   - `PLATFORM_DESKTOP`: Windows, Linux and macOS.
@@ -8,10 +10,10 @@ Note that GLFW is used by the [core](https://github.com/raysan5/raylib/blob/mast
 GLFW is *not* used on the following platforms, where custom implementations are used to manage *Window* and *Input* events:
 
   - `PLATFORM_ANDROID`: Uses the `native_app_glue` Android NDK module.
-  - `PLATFORM_RPI`: (native, no desktop) Uses `EGL`, `evdev` and standard system libraries directly.
+  - `PLATFORM_DRM`: (native, no desktop) Uses `EGL`, `evdev` and standard system libraries directly.
   - `PLATFORM_SDL`: Uses the native SDL functions.
 
-If you are interested in replacing GLFW with a custom, platform-specific implementation, the functions currently used by raylib (as of raylib 4.0) are detailed below:
+If you are interested in replacing GLFW with a custom, platform-specific implementation, the functions currently used by raylib (as of `raylib 4.0`) are detailed below:
 
 ```c
  // GLFW: Device init/close
