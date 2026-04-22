@@ -43,11 +43,9 @@ Library | Version | License | raylib module | Notes/Comments
 
  - `PLATFORM_ANDROID`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the `native_app_glue` library (provided by Android NDK). Also, native Android libraries are used to manage window/context, inputs and activity life cycle.
 
- - `PLATFORM_RPI (RPI 0,1,2,3 - native)`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the native `VideoCore` library and `EGL` for window/context management. Inputs are processed using directly `evdev` Linux libraries.
+ - `PLATFORM_DRM`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the native `DRM subsystem` and `GBM API` libraries for window/context management. Inputs are processed using `evdev` Linux libraries.
 
- - `PLATFORM_DRM (RPI 4 - native)`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the native `DRM subsystem` and `GBM API` libraries for window/context management. Inputs are processed using `evdev` Linux libraries.
-
- - `PLATFORM_WEB (HTML5)`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the `emscripten SDK` provided libraries for several input events management, specially noticeable the touch events support.
+ - `PLATFORM_WEB`: raylib uses on [rcore](https://github.com/raysan5/raylib/blob/master/src/rcore.c) module the `emscripten SDK` provided libraries for several input events management, specially noticeable the touch events support.
 
 There are also some platform-specific system libraries that do need to be linked when compiling [raylib examples](https://github.com/raysan5/raylib/tree/master/examples). The following table lists the required system libraries.
 
@@ -59,6 +57,6 @@ PLATFORM | platform dependencies | Notes
 `PLATFORM_DESKTOP:macOS` | `OpenGL`, `Cocoa`, `IOKit`, `CoreAudio`, `CoreVideo` | Required for window creation
 `PLATFORM_ANDROID` | `EGL`, `OpenGLES2.0`, `OpenSLES` | Code must be compiled using `Android NDK` libraries. Requires linkage with `native_app_glue`, `log`, `android`, `atomic`, `libc`, `libm`(math) and `dl`(dynamic loading)
 `PLATFORM_DRM` | `EGL`, `OpenGLES2.0`, `DRM`, `GBM` | Graphics run in native mode using `DRM` (no `XWindows` required) and inputs are also natively read (no `XWindows` input events), also requires linkage with `libm`(math), `pthreads`(POSIX threads), `rt` (realtime extensions: `nanosleep()`) and `dl`(dynamic loading).
-`PLATFORM_WEB (HTML5)` | `WebGL` | Code must be compiled using `emscripten SDK`, dependencies linkage is automatically detected.
+`PLATFORM_WEB` | `WebGL` | Code must be compiled using `emscripten SDK`, dependencies linkage is automatically detected.
 
 raylib is [highly modular by design](https://github.com/raysan5/raylib/wiki/raylib-architecture). Many modules can be omitted when they are not being used, and consequently, the libraries used by those modules will also be redundant.
