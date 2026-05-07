@@ -4,6 +4,8 @@ raylib requires some static memory allocated to store internal global data.
 
 This table shows the specific requirements per module. Note that it does not consider the support libraries memory requirements, included libraries can require additional globals.
 
+### raylib static memory requirements per module
+
 module | data type | x64 memory (bytes) | x86 memory (bytes) | notes
 ------ | -------------- | :----------------: | :----------------: | ------------------
 `rcore`    | `CoreData` | 3112 | 3096 | cross-platform window, input, time, storage data; adds to `PlatformData`
