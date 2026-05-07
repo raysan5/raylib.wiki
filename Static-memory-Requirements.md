@@ -27,7 +27,7 @@ module | data type | x64 memory (bytes) | x86 memory (bytes) | notes
 `rcore_desktop_rgfw` | `PlatformData` | ... | ... | adds to `RGFW` memory requirements
 `rcore_desktop_win32` | `PlatformData` | ... | ... | adds to `RGFW` memory requirements
 `rcore_web` | `PlatformData` | ... | ... | canvas data (id, size) and _GLFW window_ pointer, pixels buffer (software renderer)
-`rcore_web_emscripten` | `PlatformData` | ... | ... | canvas id, glcontext pointer, pixels buffer (software renderer)
+`rcore_web_emscripten` | `PlatformData` | 80 | 74 | canvas id, glcontext pointer, pixels buffer (software renderer)
 `rcore_drm` | `PlatformData` | ... | ... | ...
 `rcore_android` | `PlatformData` | ... | ... | Android application and EGL display data
 `rcore_memory` | `PlatformData` | 16 | 12 | Screen pixels buffer pointer and time frequency; adds to `rlsw`
