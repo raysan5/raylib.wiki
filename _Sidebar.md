@@ -5,6 +5,7 @@
 * [Syntax analysis](raylib-syntax-analysis)
 * [Data structures](raylib-data-structures)
 * [Enumerated types](raylib-enumerated-types)
+* [Static memory requirements](static-memory-requirements)
 * [External dependencies](raylib-dependencies)
 * [GLFW dependency](raylib-GLFW-dependency)
 * [*libc* dependency](raylib-libc-dependency)
