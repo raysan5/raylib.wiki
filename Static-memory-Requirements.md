@@ -25,7 +25,7 @@ module | data type | x64 memory (bytes) | x86 memory (bytes) | notes
 `rcore_desktop_glfw` | `PlatformData` | 16 | 8 | OS-dependant; adds to `GLFW` memory requirements
 `rcore_desktop_sdl` | `PlatformData` | ... | ... | SDL required data; adds to `SDL` memory requirements
 `rcore_desktop_rgfw` | `PlatformData` | ... | ... | adds to `RGFW` memory requirements
-`rcore_desktop_win32` | `PlatformData` | ... | ... | adds to `RGFW` memory requirements
+`rcore_desktop_win32` | `PlatformData` | ... | ... | window and input data
 `rcore_web` | `PlatformData` | ... | ... | canvas data (id, size) and _GLFW window_ pointer, pixels buffer (software renderer)
 `rcore_web_emscripten` | `PlatformData` | 80 | 74 | canvas id, glcontext pointer, pixels buffer (software renderer)
 `rcore_drm` | `PlatformData` | ... | ... | ...
