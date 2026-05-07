@@ -18,7 +18,9 @@ module | data type | x64 memory (bytes) | x86 memory (bytes) | notes
 
 `rcore` includes different modules depending on target platform, every platform module defines a `PlatformData` structure to contain the static memory requirements for that platform, size varyes by module.
 
-Platform modules requirements _TODO_
+### Platform modules requirements
+
+_TODO: Complete table with missing `PlatformData` sizes_
 
 module | data type | x64 memory (bytes) | x86 memory (bytes) | notes
 ------ | -------------- | :----------------: | :----------------: | ------------------
