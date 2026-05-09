@@ -26,7 +26,9 @@ raylib extra modules are designed to be as decoupled as possible from the other 
 
 Most of the secondary modules (`raymath`, `rcamera`, `rgestures`, `raygui`, `rres`) can also be used as standalone libraries. They are distributed as configurable, single-file, header-only libraries, allowing them to be independently added to any project. Being header-only means that the file also contains function implementations. That can be extremely useful when you want to drop a library (a bunch of functions) into your codebase to provide specific functionality. However, creating a header-only module is not trivial, as the module must implement very specific functionality, while minimizing external dependencies and global variables. Simply put, it must be completely portable.
 
-**NOTE**: *The `raymath`, `rcamera` and `rgestures` modules are all compiled with raylib by default.*
+**NOTES**:
+- *The `raymath` types, `rcamera` and `rgestures` modules are all compiled with raylib by default.*
+- *When including modules like `raymath` alongside `raylib`, `raylib` should be included first, before other additional modules.*
 
 raylib also uses some external libraries (most of which are included as single-file, header-only libraries), including the well known [stb libraries](https://github.com/nothings/stb) and [some other similar libraries](https://github.com/raysan5/raylib/tree/master/src/external).
 
