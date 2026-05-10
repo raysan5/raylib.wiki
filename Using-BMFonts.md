@@ -11,6 +11,7 @@ Some notes:
  - Be careful when changing font size in BMFont `Font Settings`, texture size in `Export Settings` also requires to change to fit new size (BMFont does not change this automatically), `Visualize` font on BMFont to make sure everything is ok.
 
  - raylib requires the .png file together with the .fnt text file (not binary) placed in the same folder.
+ - presently, only LoadFont can be used to load .fnt files. LoadFontEx and LoadFontFromMemory both silenty fail and return the default font.
 
 
 Alternatively, it's possible to use the web tool [Littera](http://kvazars.com/littera/) to generate BMFonts but due to some differences with original software, some exported fonts could not work with raylib.
