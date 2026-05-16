@@ -11,7 +11,7 @@ Simply follow the instructions in that link and you will be done, you do not nee
 ## (Manual Setup) Download raylib
 Get the raylib sources from 
 https://github.com/raysan5/raylib
-Download the zip file, or clone the repository. It doens't matter what one you use.
+Download the zip file, or clone the repository. It doesn't matter what one you use.
 Put the raylib sources in a folder called raylib inside your game folder (The same folder this file is in). The folder must be named raylib, it can not be raylib-master. The raylib folder should contain all the sources from raylib (including the 'src' folder)
 
 # Example app
