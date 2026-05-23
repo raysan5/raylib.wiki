@@ -259,9 +259,7 @@ cd ../..
 # NOTE: If you changed the storepass and keypass in the setup process, change them here too
 $BUILD_TOOLS/zipalign -f 4 game.apk game.final.apk
 mv -f game.final.apk game.apk
-
-# Install apksigner with `sudo apt install apksigner`
-apksigner sign  --ks android/raylib.keystore --out my-app-release.apk --ks-pass pass:raylib game.apk
+$BUILD_TOOLS/apksigner sign  --ks android/raylib.keystore --out my-app-release.apk --ks-pass pass:raylib game.apk
 mv my-app-release.apk game.apk
 
 # Install to device or emulator
