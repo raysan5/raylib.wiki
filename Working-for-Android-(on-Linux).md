@@ -53,7 +53,7 @@ git clone https://github.com/raysan5/raylib --depth 1
 Build raylib for ARM and x86 architectures, both 32 and 64 bit. You can exclude some of these if you know what you're doing. Make sure you don't see any errors and that the file sizes in `lib` make sense for each architecture.
 ```sh
 cd raylib/src
-cp raylib.h ../../include
+cp raylib.h -t ../../include
 make clean
 make PLATFORM=PLATFORM_ANDROID ANDROID_NDK=../../android/ndk ANDROID_ARCH=arm ANDROID_API_VERSION=34
 mv libraylib.a ../../lib/armeabi-v7a
