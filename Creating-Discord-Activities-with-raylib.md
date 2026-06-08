@@ -13,7 +13,7 @@ First create a discord application on [Discord](https://discord.com/developers/a
 
 ## Template setup
 
-You next steps are to download the template like so:
+Your next steps are to download the template like so:
 
 ```sh
 git clone git@github.com:discord/getting-started-activity.git raylib-activities
