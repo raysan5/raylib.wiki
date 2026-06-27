@@ -22,10 +22,10 @@ Alternatively, you can install only the required tools manually. To do this, dow
 - Open a command prompt, navigate to `android-sdk/tools/bin`, and run the following commands:
   ```
   sdkmanager --sdk_root=<path_to_sdk> --update
-  sdkmanager --sdk_root=<path_to_sdk> --install build-tools;<version>
-  sdkmanager --sdk_root=<path_to_sdk> --install platform-tools
-  sdkmanager --sdk_root=<path_to_sdk> --install platforms;android-<api_level>
-  sdkmanager --sdk_root=<path_to_sdk> --install extras;google;usb_driver
+  sdkmanager --sdk_root=<path_to_sdk> --install "build-tools;<version>"
+  sdkmanager --sdk_root=<path_to_sdk> --install "platform-tools"
+  sdkmanager --sdk_root=<path_to_sdk> --install "platforms;android-<api_level>"
+  sdkmanager --sdk_root=<path_to_sdk> --install "extras;google;usb_driver"
   ```
 
 > [!NOTE]
