@@ -9,7 +9,7 @@ Android requires a set of tools to do all the build process to generate an APK:
 
 ### 1. Open JDK
 
-You can download the JDK from [here](https://jdk.java.net/13/) and extract it to a directory. The raylib `Makefile.Android` scripts expect it to be located at `C:\open-jdk`.
+You can download the JDK from [here](https://jdk.java.net/26/) and extract it to a directory. The raylib `Makefile.Android` scripts expect it to be located at `C:\open-jdk`.
 
 ### 2. Android SDK
 
