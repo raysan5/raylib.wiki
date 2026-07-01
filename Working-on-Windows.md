@@ -1,5 +1,3 @@
-
-
 ## Building raylib on Windows
 
 There are several ways to get setup on Windows. This page will go through them from the easiest to the most difficult.
@@ -51,7 +49,7 @@ If you do not want to use the quickstart, you have several options
 
 4. Goto `C:\w64devkit` run `w64devkit.exe`，which launches a console
 
-5. Create `raylib_hello_world.c` in the folder you created
+5. Create `raylib_basic_window.c` in the folder you created
 ```c
 #include "raylib.h"
 
@@ -77,7 +75,7 @@ int main()
 ```
 
 5. Compile in w64devkit.exe console:
-> `gcc -o raylibhelloworld.exe raylibhelloworld.c  -I include -L lib -lraylib -lgdi32 -lwinmm`
+> `gcc -o raylib_basic_window.exe raylib_basic_window.c -Iinclude -Llib -lraylib -lgdi32 -lwinmm`
 
 6. Run：
 > `./raylibhelloworld.exe`
@@ -92,15 +90,15 @@ Using MinGW make tool, just navigate from command line to `raylib/src/` folder a
 
 You can download and install raylib using the [vcpkg](https://github.com/Microsoft/vcpkg) dependency manager:
 
-      git clone https://github.com/Microsoft/vcpkg.git
-      cd vcpkg
-      bootstrap-vcpkg.bat
-      vcpkg integrate install
-      vcpkg install raylib
+    git clone https://github.com/Microsoft/vcpkg.git
+    cd vcpkg
+    bootstrap-vcpkg.bat
+    vcpkg integrate install
+    vcpkg install raylib
 
 The default triplet in vcpkg is set to "x86-windows". If you want to install x64 version instead, you should use following command:
 
-      vcpkg install raylib:x64-windows
+    vcpkg install raylib:x64-windows
 
 *The raylib port in vcpkg is kept up to date by Microsoft team members and community contributors. If the version is out of date, please [create an issue or pull request](https://github.com/Microsoft/vcpkg) on the vcpkg repository.*
 
@@ -111,6 +109,7 @@ The instructions below are focused on compiling raylib using Notepad++ as the ed
 Just open `raylib/src/raylib.h` source file on Notepad++ and execute (F6) the script `raylib_source_compile`
 
 ## A note on dependencies
+
 raylib includes all of it's own external dependencies on windows. There are only 2 system libraries that need to be linked to raylib for a game to work.
 
 * GDI32: This is the interface to the window setup and drawing functions that raylib and GLFW need to work on Windows.
@@ -126,15 +125,15 @@ Just open your example source file on Notepad++ and execute (F6) the script `ray
 
 Using MinGW make tool, just navigate from command line to `raylib/examples/` folder and type:
 
-    mingw32-make PLATFORM=PLATFORM_DESKTOP
+    make PLATFORM=PLATFORM_DESKTOP
 
 ### Build ONE example using gcc/g++
 
 Open `w64devkit.exe` in `C:\raylib\w64devkit` then cd to `c:/raylib/raylib/examples/core` and type:
 
-    gcc core_basic_window.c -lraylib -lgdi32 -lwinmm
+    gcc -o core_basic_window core_basic_window.c -lraylib -lgdi32 -lwinmm
 
-This will output `a.exe` to the current directory, where you can run it with `./a.exe`.
+This will output `core_basic_window.exe` to the current directory, where you can run it with `./core_basic_window.exe`.
 
 ### Build ONE example using msvc/cl
 
