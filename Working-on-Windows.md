@@ -52,7 +52,7 @@ If you do not want to use the quickstart, you have several options
 4. Goto `C:\w64devkit` run `w64devkit.exe`，which launches a console
 
 5. Create `raylib_hello_world.c` in the folder you created
-```
+```c
 #include "raylib.h"
 
 int main()
