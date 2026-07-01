@@ -45,29 +45,34 @@ If you do not want to use the quickstart, you have several options
 
 2. Create a folder you want to build your game in.
 
-3. Download `raylib-5.0_win64_mingw-w64.zip` from https://github.com/raysan5/raylib/releases
+3. Download `[raylib-6.0_win32_mingw-w64.zip](https://github.com/raysan5/raylib/releases/download/6.0/raylib-6.0_win32_mingw-w64.zip)` from https://github.com/raysan5/raylib/releases
 
 > Unzip `include` and `lib ` to the folder you just created
 
-4. Goto `c:\w64devkit` run `w64devkit.exe`，which launches a console
+4. Goto `C:\w64devkit` run `w64devkit.exe`，which launches a console
 
-5. Create `raylibhelloworld.c` in the folder you created
+5. Create `raylib_hello_world.c` in the folder you created
 ```
 #include "raylib.h"
 
-int main() {
-  const int screenWidth = 800;
-  const int screenHeight = 600;
-  InitWindow(screenWidth, screenHeight, "raylib basic window");
-  SetTargetFPS(60);
-  while (!WindowShouldClose()) {
-    BeginDrawing();
-    ClearBackground(RAYWHITE);
-    DrawText("It works!", 20, 20, 20, BLACK);
-    EndDrawing();
-  }
-  CloseWindow();
-  return 0;
+int main()
+{
+    const int screenWidth = 800;
+    const int screenHeight = 450;
+  
+    InitWindow(screenWidth, screenHeight, "raylib basic window");
+    SetTargetFPS(60);
+  
+    while (!WindowShouldClose())
+    {
+        BeginDrawing();
+        ClearBackground(RAYWHITE);
+        DrawText("Welcome to raylib!", 200, 200, 40, DARKGRAY);
+        EndDrawing();
+    }
+  
+    CloseWindow();
+    return 0;
 }
 ```
 
