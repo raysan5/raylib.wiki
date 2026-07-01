@@ -282,7 +282,7 @@ It will allow you to access the webpage from a browser directly from that direct
 ```
 localhost:8080/project_name.html
 ```
-Alternatively, if you have the emscripten binaries in your path, you can run the following command
+Alternatively, if you have the emscripten binaries in your path, you can run the following command:
 ```
 emrun project_name.html
 ```
