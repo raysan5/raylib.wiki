@@ -33,5 +33,5 @@ Lets you know of cmake files made available.
 Simplest way, only needing to link the library:
 
 ```
-$ gcc core_basic_window.c -lraylib -o core_basic_window
+$ cc core_basic_window.c -o raylib -I/usr/local/include -L/usr/local/lib -lraylib
 ```
