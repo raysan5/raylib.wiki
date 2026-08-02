@@ -30,4 +30,4 @@ PLATFORM_WEB | HTML5 (browser) | `WebGL 2.0` <br>`(OpenGL ES 3.0)` | `OpenGL ES 
 
 Please let me know if you require one of those backends to be implemented.
 
-Additionally, I'm planning a new graphics backend: a simple 2D software renderer. I think it could be useful on some embedded platforms... still on design phase.
+Additionally, I'm planning a new graphics backend: a simple 2D software renderer. I think it could be useful on some embedded platforms... still on design phase. 
