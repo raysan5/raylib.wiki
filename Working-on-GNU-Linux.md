@@ -32,7 +32,7 @@ Make sure to use right mirror to install required packages:
 
 ```Server = htpps://steamdeck-packages.steamos.cloud/archlinux-mirror/$repo/os/$arch```
 
-    sudo pacman -S base-devel glibc linux-api-header alsa-lib mesa xorgproto libx11 libxrandr libxi libxcursor libxinerama libxext libxrender libxfixes
+    sudo pacman -S base-devel glibc linux-api-headers alsa-lib mesa xorgproto libx11 libxrandr libxi libxcursor libxinerama libxext libxrender libxfixes
 
 ##### Void Linux
     sudo xbps-install make alsa-lib-devel libglvnd-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel mesa MesaLib-devel
