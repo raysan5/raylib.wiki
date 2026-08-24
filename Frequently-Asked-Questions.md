@@ -255,11 +255,13 @@ Now the `RenderTexture` depth texture can be drawn as a regular texture... but n
 
 ## Why is my font blurry?
 
-If you call `LoadFont()`, the text will be loaded at a fixed size (32 pixels height). If you draw this text at anything other than this fixed size (32 pixles height for `.ttf`/`.otf` fonts), the font texture will be scaled. Scaling introduces artifacts. Scaling up will introduce blur. You can load your font with `LoadFontEx()` and specify the size you want to use it at for the best possible quality. You can pass in `NULL` for `fontChars` and `0` for `glyphCount` to load the default character set.
+If you call `LoadFont()`, the text will be loaded at a fixed size (32 pixels height). If you draw this text at anything other than this fixed size (32 pixels height for `.ttf`/`.otf` fonts), the font texture will be scaled. Scaling introduces artifacts. Scaling up will introduce blur. You can load your font with `LoadFontEx()` and specify the size you want to use it at for the best possible quality. You can pass in `NULL` for `fontChars` and `0` for `glyphCount` to load the default character set.
 
 ```c
 LoadFontEx("myfont.ttf", 50, NULL, 0);
 ```
+
+In the case of the default font, the natural size is 10 pixels and it will look best at multiples of that (10, 20, 30, etc)
 
 ## How do I load my 3d model animations in raylib?
 
