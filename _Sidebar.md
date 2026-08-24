@@ -1,4 +1,5 @@
-## [Frequently Asked Questions](https://github.com/raysan5/raylib/wiki/Frequently-Asked-Questions)
+## Frequently Asked Questions
+* [FAQ](https://github.com/raysan5/raylib/wiki/Frequently-Asked-Questions)
 
 ## Library Design
 * [Architecture](raylib-architecture)
