@@ -39,6 +39,9 @@ Make sure to use right mirror to install required packages:
  - ##### For intel drivers
        sudo xbps-install mesa-dri mesa-intel-dri
 
+##### OpenSUSE (Tumbleweed/Leap) Linux
+    sudo zypper in alsa-devel Mesa-libGL-devel libX11-devel libXrandr-devel libXi-devel libXcursor-devel libXinerama-devel libatomic1
+
 ## Raylib-Quickstart, the simple solution to get started quickly.
 The quickstart is a cross platform template for all desktop platforms that will setup raylib automatically.
 
