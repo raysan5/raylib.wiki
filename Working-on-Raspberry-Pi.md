@@ -11,6 +11,7 @@ raylib supports the following Raspberry Pi models:
  - Raspberry Pi 2 (all models)
  - Raspberry Pi 3 (all models)
  - Raspberry Pi 4 (all models)
+ - Raspberry Pi 5 (all models)
 
 raylib supports the platforms/OSs, **desktop and native modes**: 
 
