@@ -16,7 +16,7 @@
 * [Custom shaders](raylib-generic-uber-shader-and-custom-shaders)
 * [Coding conventions](raylib-coding-conventions)
 * [Integration with other libs](raylib-integration-with-other-libraries)
-* [Platform-specific concerns](platform-specific-concerns)
+* [Platform-specific concerns](Platform‐specific-concerns)
 
 ## Development Platforms
 * [Working on Windows](Working-on-Windows)
