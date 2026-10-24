@@ -1,7 +1,7 @@
 
 # Table Of Contents
 
-- [Can I run raylib in my old PC?](#can-i-run-raylib-in-my-old-pc)
+- [Can I run raylib on my old PC?](#can-i-run-raylib-on-my-old-pc)
 - [What are the default paths?](#what-are-the-default-paths)
 - [What are the dependencies on Windows?](#what-are-the-dependencies-on-windows)
 - [How do I remove the log?](#how-do-i-remove-the-log)
@@ -24,9 +24,31 @@
 - [Why does `DrawMeshInstanced` not draw anything?](#why-does-drawmeshinstanced-not-draw-anything)
 - [Why is raylib using integrated graphics when a dedicated GPU is available?](#Why-is-raylib-using-integrated-graphics-when-a-dedicated-GPU-is-available)
 
-## Can I run raylib in my old PC?
+## Can I run raylib on my old PC?
 
-Yes, you can. raylib comes compiled by default for OpenGL 3.3 backend but it can be recompiled for older OpenGL versions! It can be recompiled for OpenGL 1.1 (1997) and OpenGL 2.1 (2006). To do that using Notepad++, just follow this steps:
+Absolutely! You can get raylib to work on versions of Windows as old as Windows XP using [RGFW](https://github.com/ColleagueRiley/RGFW) as backend.
+
+**NOTE:** A small bug in RGFW currently prevents raylib from building correctly with the `RGFW_NO_DWM` option.
+
+To fix this, open `src/external/RGFW/RGFW.h`, and comment out line 10628 containing `DwmSetWindowAttributeSRC(win->src.window, 20 /* DWMWA_USE_IMMERSIVE_DARK_MODE */, &value, sizeof(value));`.
+
+**TODO:** Remove this note when this is fixed.
+
+**NOTE:** For an old computer, you would probably want to modify the OpenGL version used for RGFW in `Makefile` to use something older like OpenGL 1.1 or 2.1.
+
+### Build on Windows XP
+
+Build raylib with `make PLATFORM=PLATFORM_DESKTOP_RGFW CUSTOM_CFLAGS="-DRGFW_NO_DWM -DRGFW_NO_DPI"`.
+
+### Build for Windows XP on Linux (Ubuntu/Debian)
+
+Install the `mingw-w64` package with `sudo apt install mingw-w64`.
+
+Build raylib with `make PLATFORM=PLATFORM_DESKTOP_RGFW PLATFORM_OS=WINDOWS CC=i686-w64-mingw32-gcc AR=i686-w64-mingw32-ar CUSTOM_CFLAGS="-D _WIN32_WINNT=0x0501 -DRGFW_NO_DWM -DRGFW_NO_DPI"`.
+
+### OpenGL version recompilation in Notepad++
+
+Raylib comes compiled by default for OpenGL 3.3 backend but it can be recompiled for older OpenGL versions! It can be recompiled for OpenGL 1.1 (1997) and OpenGL 2.1 (2006). To do that using Notepad++, just follow this steps:
 
 1. Open scripts execution window (F6)
 2. Execute Notepad++ script: `raylib_source_compile` but choose the desired OpenGL API version: 
