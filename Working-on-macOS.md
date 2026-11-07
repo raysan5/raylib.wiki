@@ -114,7 +114,7 @@ cp raylib/src/libraylib.a YOUR_PROJECTS_ROOT_FOLDER
 
 4. Build your project!
 ```
-clang -framework CoreVideo -framework IOKit -framework Cocoa -framework GLUT -framework OpenGL libraylib.a my_app.c -o my_app
+clang -framework CoreVideo -framework IOKit -framework Cocoa -framework GLUT -framework OpenGL -framework QuartzCore libraylib.a my_app.c -o my_app
 ```
 
 Note: If you are compiling a C++ project, you will need to make sure your compiler supports C++11 standards. With clang you can enable this by passing `-std=c++11`, see https://clang.llvm.org/cxx_status.html for more details.
