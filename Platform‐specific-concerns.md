@@ -5,3 +5,4 @@ Here it is a list of platform-specific concerns, listing non-consistent behaviou
     - `SetMousePosition()`, RGFW inconsistencies on HighDPI: https://github.com/raysan5/raylib/pull/6328 
 
 - Windowing:
+    - When `FLAG_WINDOW_HIGHDPI` is disabled, `GetWindowScaleDPI()` returns `1.0` on `GLFW`. `SDL` and `RGFW` return the actual window DPI scale. https://github.com/raysan5/raylib/pull/6372
