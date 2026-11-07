@@ -9,3 +9,4 @@ Here it is a list of platform-specific concerns, listing non-consistent behaviou
 
 - Keyboard:
     - `IsKeyDown(KEY_PRINT_SCREEN)` doesn't work on `GLFW` when running on Windows. It works properly on the `Win32` backend: https://github.com/raysan5/raylib/pull/6255
+    - In GLFW, caps/num lock are set based the corresponding lock state of each key, rather than literal key presses. Other backends use the actual key state. First noted here: https://github.com/raysan5/raylib/pull/6255
