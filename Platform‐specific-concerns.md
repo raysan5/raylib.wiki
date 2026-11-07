@@ -6,3 +6,6 @@ Here it is a list of platform-specific concerns, listing non-consistent behaviou
 
 - Windowing:
     - When `FLAG_WINDOW_HIGHDPI` is disabled, `GetWindowScaleDPI()` returns `1.0` on `GLFW`. `SDL` and `RGFW` return the actual window DPI scale. https://github.com/raysan5/raylib/pull/6372
+
+- Keyboard:
+    - `IsKeyDown(KEY_PRINT_SCREEN)` doesn't work on `GLFW` when running on Windows. It works properly on the `Win32` backend: https://github.com/raysan5/raylib/pull/6255
