@@ -225,10 +225,6 @@ for ABI in $ABIS; do
 		-lraylib -lnative_app_glue -llog -landroid -lEGL -lGLESv2 -lOpenSLES -latomic -lc -lm -ldl
 done
 
-NOTE : 
-
-On newer NDKs in `android_copy/android/ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android29-clang`
-Already contains `--target=aarch64-linux-android29`, and you need to remove `-target aarch64` from the `ABI_FLAGS` of `arm64-v8a`
 
 # ______________________________________________________________________________
 #
@@ -270,6 +266,10 @@ mv my-app-release.apk game.apk
 # Install to device or emulator
 android/sdk/platform-tools/adb install -r game.apk
 ```
+NOTE : 
+
+On newer NDKs in `android_copy/android/ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android29-clang`
+Already contains `--target=aarch64-linux-android29`, and you need to remove `-target aarch64` from the `ABI_FLAGS` of `arm64-v8a`
 
 # Improvements
 raylib android support could still be improved, there are a few issues:
