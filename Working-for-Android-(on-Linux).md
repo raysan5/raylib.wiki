@@ -300,4 +300,5 @@ myFont = LoadFont("font.ttf");
 ## Logs
 
 To view the raylib logs, you can use `android/sdk/platform-tools/adb logcat`
+
 To view android logs, you can use `android/sdk/platform-tools/adb logcat -s AndroidRuntime:E`
