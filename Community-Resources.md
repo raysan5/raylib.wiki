@@ -60,6 +60,10 @@ This is a list of community resources, originally listed in [awesome-raylib](htt
 | [Animator-For-Raylib-CS](https://github.com/EMoore13/Animator-For-Raylib-CS) | EMoore13 | Modified version of AliElSaleh's Animator-For-Raylib made to work with the raylib-cs nuget package, Written in C#. |
 | [Animator-For-Raylib](https://github.com/AliElSaleh/Animator-For-Raylib) | AliElSaleh | C/C++ Animator lib. |
 | [RaylibCs-UI](https://github.com/LilySweetCat/RaylibCs-UI) | LilySweetCat | Just a simple UI using raylib, Written in C#. |
+| [raylib-debug-kit](https://github.com/binRick/raylib-debug-kit) | binRick | Single-header event log, on-demand screenshots, seeded repeatable runs and debug overlay for raylib games. |
+| [raylib-touch-kit](https://github.com/binRick/raylib-touch-kit) | binRick | Single-header on-screen analog stick and buttons for raylib games on phones and tablets, multi-touch, no assets. |
+| [raylib-canvas-kit](https://github.com/binRick/raylib-canvas-kit) | binRick | Single-header fixed-resolution rendering at any window size: letterbox, pixel-perfect, fill or stretch, with input mapped back. |
+| [raylib-dev-kit](https://github.com/binRick/raylib-dev-kit) | binRick | Single-header developer modes for raylib games: sound board, asset gallery and custom sandboxes. |
 
 ## Softwares
 
@@ -333,6 +337,7 @@ These are bindings not currently listed in [BINDINGS.md](https://github.com/rays
 | [raylib_template](https://github.com/ruscito/raylib_template) | ruscito | raylib template for MacOS. |
 | [raylib-scaffold](https://github.com/waruqi/raylib-scaffold) | waruqi | Minimal raylib project template that uses XMake. |
 | [RayTemplateC](https://github.com/GoldenbergDaniel/RayTemplateC) | GoldenbergDaniel | Template for the raylib library in C. |
+| [raylib-ship-kit](https://github.com/binRick/raylib-ship-kit) | binRick | Template to ship a raylib C game to macOS, Windows, Linux, web, iPhone and iPad with one command each. |
 
 ### Articles
 
